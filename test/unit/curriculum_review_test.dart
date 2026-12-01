@@ -617,6 +617,46 @@ void main() {
     );
   });
 
+  test(
+    'diptote draft follows idafa in Level 2 without changing release order',
+    () {
+      final diptote = catalog.lessons.singleWhere(
+        (item) => item.id == 'lesson_59',
+      );
+      final levelTwo = catalog.levels.singleWhere(
+        (level) => level.id == 'level_02',
+      );
+
+      expect(diptote.order, 59);
+      expect(diptote.prerequisites, ['lesson_12']);
+      expect(diptote.review.status, ReviewStatus.pendingReview);
+      expect(diptote.review.reviewer, isNull);
+      expect(diptote.review.reviewedAt, isNull);
+      expect(diptote.exercises, hasLength(10));
+      expect(diptote.repeatExercises, hasLength(10));
+      expect(diptote.mindMap!.branches.length, greaterThanOrEqualTo(3));
+      expect(
+        diptote.sections.first.body.en,
+        contains('not an unchanging word'),
+      );
+      expect(
+        diptote.sections.first.body.ar,
+        contains('ليس اسمًا لا يتغير آخره'),
+      );
+      expect(
+        levelTwo.lessonIds.indexOf('lesson_59'),
+        levelTwo.lessonIds.indexOf('lesson_12') + 1,
+      );
+
+      final jarrExample = diptote.sections.first.examples.first;
+      expect(jarrExample.tokens.single.grammarState, GrammarState.jarr);
+      expect(
+        jarrExample.tokens.single.grammaticalSign.en,
+        'Fatha in place of kasra',
+      );
+    },
+  );
+
   test('semantic idafa is qualified rather than overgeneralized', () {
     final addition = lesson(12);
     expect(addition.objectives[1].ar, contains('إلا في بعض المسائل'));
@@ -759,7 +799,7 @@ void main() {
   );
 
   test('removes headlines lesson, renumbers, and applies new author updates', () {
-    expect(catalog.lessons, hasLength(58));
+    expect(catalog.lessons, hasLength(59));
     expect(lesson(35).title.ar, 'المبني للمجهول');
     expect(lesson(35).prerequisites, ['lesson_34']);
     expect(lesson(37).title.ar, 'تعدد الإضافة');

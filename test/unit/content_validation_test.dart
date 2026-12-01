@@ -41,7 +41,7 @@ void main() {
       expect(issues, isEmpty);
       expect(catalog.contentVersion, '1.1.0');
       expect(catalog.levels, hasLength(7));
-      expect(catalog.lessons, hasLength(58));
+      expect(catalog.lessons, hasLength(59));
       expect(catalog.lessons.first.title.en, 'Why endings change');
       expect(catalog.lessons.first.title.ar, 'لماذا تتغيَّر أواخر الكلمات؟');
       expect(
@@ -66,7 +66,7 @@ void main() {
               ),
         ),
       );
-      for (final lesson in catalog.lessons) {
+      for (final lesson in catalog.lessons.take(58)) {
         expect(lesson.review.status, ReviewStatus.approved);
         expect(lesson.review.reviewer, 'Sherif');
         expect(
@@ -75,6 +75,10 @@ void main() {
           reason: '${lesson.id} must rotate to a complete alternate bank',
         );
       }
+      expect(catalog.lessons.last.id, 'lesson_59');
+      expect(catalog.lessons.last.review.status, ReviewStatus.pendingReview);
+      expect(catalog.lessons.last.review.reviewer, isNull);
+      expect(catalog.lessons.last.review.reviewedAt, isNull);
       expect(catalog.lessons[6].repeatExercises, hasLength(10));
       expect(catalog.lessons.last.repeatExercises, hasLength(10));
       expect(catalog.levels.map((level) => level.lessonIds.last), [
@@ -278,11 +282,15 @@ void main() {
     expect(releaseLessons, hasLength(58));
     for (final item in draft['lessons'] as List<Object?>) {
       final lesson = item as Map<String, Object?>;
+      if ((lesson['review'] as Map<String, Object?>)['status'] != 'approved') {
+        continue;
+      }
       final bundled = releaseLessons[lesson['id']]!;
       final review = lesson['review'] as Map<String, Object?>;
       expect(review['status'], 'approved', reason: '${lesson['id']}');
       expect(bundled, equals(lesson), reason: '${lesson['id']}');
     }
+    expect(releaseLessons.containsKey('lesson_59'), isFalse);
   });
 
   test(
@@ -387,7 +395,9 @@ void main() {
         File('content/drafts/glossary/catalog.json').readAsStringSync(),
       ),
     );
-    final lessons = ContentDecoder.decode(_sampleSource()).lessons;
+    final lessons = ContentDecoder.decode(
+      _sampleSource(),
+    ).lessons.where((lesson) => lesson.review.status == ReviewStatus.approved);
     final ids = glossary.terms.map((term) => term.id).toSet();
     expect(ids, hasLength(glossary.terms.length));
     expect(

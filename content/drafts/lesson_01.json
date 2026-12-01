@@ -40,6 +40,7 @@
         "lesson_10",
         "lesson_11",
         "lesson_12",
+        "lesson_59",
         "lesson_13",
         "lesson_14",
         "lesson_15"
@@ -71592,6 +71593,1379 @@
             "examples": [
               "زَيْدٌ عَاذِرٌ",
               "الْمُعَلِّمُ يَنْصَحُ الطَّالِبَ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lesson_59",
+      "order": 59,
+      "title": {
+        "en": "Diptotes: nouns that do not decline fully",
+        "ar": "الممنوع من الصرف"
+      },
+      "objectives": [
+        {
+          "en": "Recognize familiar diptote forms such as أحمد and مساجد without treating every name or broken plural as a diptote.",
+          "ar": "أن تتعرّف إلى أمثلة شائعة للممنوع من الصرف مثل أحمد ومساجد، دون تعميم الحكم على كل علم أو جمع تكسير."
+        },
+        {
+          "en": "Explain why a diptote can be in jarr while showing fatha instead of kasra when it has neither ال nor an idafa complement.",
+          "ar": "أن تبيّن أن الممنوع من الصرف قد يكون مجرورًا وعلامة جره الفتحة نيابة عن الكسرة إذا خلا من «الـ» والإضافة."
+        },
+        {
+          "en": "Recognize that a diptote takes kasra in jarr when it is definite with ال or is the first term of an idafa.",
+          "ar": "أن تميّز رجوع الكسرة إلى الممنوع من الصرف عند اقترانه بـ«الـ» أو وقوعه مضافًا."
+        }
+      ],
+      "prerequisites": [
+        "lesson_12"
+      ],
+      "estimatedMinutes": 16,
+      "sections": [
+        {
+          "id": "what-diptote-means",
+          "type": "introduction",
+          "title": {
+            "en": "A special kind of noun",
+            "ar": "اسم له حكم خاص"
+          },
+          "body": {
+            "en": "A diptote is not an unchanging word. Its ending still changes with its role, but it does not take tanwin and has a special sign in jarr. An ordinary noun such as كِتَابٌ takes tanwin and usually kasra after a preposition: بِكِتَابٍ. Compare أحمدُ (subject/raf), رأيتُ أحمدَ (object/nasb), and مررتُ بأحمدَ (jarr after باء). In the last example, أحمد is still in jarr; fatha is its special jarr sign, not nasb. A diptote normally takes kasra in jarr if it has ال or is mudaf. Not every proper name or broken plural is a diptote.",
+            "ar": "الممنوع من الصرف ليس اسمًا لا يتغير آخره؛ بل يتغير آخره بحسب موقعه، ولا يقبل التنوين، وله علامة خاصة في الجر. فالاسم المصروف مثل «كِتَابٌ» يقبل التنوين، ويُجر غالبًا بالكسرة بعد حرف الجر: «بِكِتَابٍ». قارن: «أَحْمَدُ» فاعل مرفوع، و«رَأَيْتُ أَحْمَدَ» مفعول به منصوب، و«مَرَرْتُ بِأَحْمَدَ» اسم مجرور بالباء. في المثال الأخير «أحمد» مجرور فعلًا؛ والفتحة علامة الجر هنا وليست نصبًا. ويُجر الممنوع من الصرف بالكسرة إذا اقترن بـ«الـ» أو وقع مضافًا. وليس كل علم أو جمع تكسير ممنوعًا من الصرف."
+          },
+          "examples": [
+            {
+              "id": "diptote-masajid",
+              "vocalized": "صَلَّيْتُ فِي مَسَاجِدَ وَاسِعَةٍ",
+              "unvocalized": "صليت في مساجد واسعة",
+              "tokens": [
+                {
+                  "text": "مساجد",
+                  "vocalized": "مَسَاجِدَ",
+                  "start": 8,
+                  "end": 13,
+                  "role": {
+                    "en": "Noun governed by the preposition في",
+                    "ar": "اسم مجرور بحرف الجر «في»"
+                  },
+                  "grammarState": "jarr",
+                  "grammaticalSign": {
+                    "en": "Fatha in place of kasra",
+                    "ar": "الفتحة نيابة عن الكسرة"
+                  },
+                  "ending": "َ",
+                  "reason": {
+                    "en": "مساجد follows a familiar diptote pattern. Here it has neither ال nor an idafa complement, so fatha marks its jarr.",
+                    "ar": "«مساجد» من صيغ منتهى الجموع، وهو هنا غير مضاف ولا مقترن بـ«الـ»؛ لذلك جُر بالفتحة."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "diptote-ahmad",
+              "vocalized": "مَرَرْتُ بِأَحْمَدَ",
+              "unvocalized": "مررت بأحمد",
+              "tokens": [
+                {
+                  "text": "أحمد",
+                  "vocalized": "أَحْمَدَ",
+                  "start": 6,
+                  "end": 10,
+                  "role": {
+                    "en": "Proper name governed by باء",
+                    "ar": "علم مجرور بالباء"
+                  },
+                  "grammarState": "jarr",
+                  "grammaticalSign": {
+                    "en": "Fatha in place of kasra",
+                    "ar": "الفتحة نيابة عن الكسرة"
+                  },
+                  "ending": "َ",
+                  "reason": {
+                    "en": "أحمد is a familiar diptote proper name. The preposition makes it jarr; its fatha is the sign of that jarr.",
+                    "ar": "«أحمد» علم ممنوع من الصرف في هذا المثال. جرّه حرف الجر، وعلامة جره الفتحة."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "when-fatha-marks-jarr",
+          "type": "workedExample",
+          "title": {
+            "en": "When does jarr use fatha?",
+            "ar": "متى تكون علامة الجر الفتحة؟"
+          },
+          "body": {
+            "en": "For a diptote, check two things: is it joined to ال, or is it the mudaf in an idafa? If neither applies, it takes fatha in jarr. Compare the same noun in three contexts: في مساجدَ (fatha); في المساجدِ (kasra with ال); في مساجدِ المدينةِ (kasra because مساجد is mudaf). In all three, مساجد is in jarr.",
+            "ar": "إذا جُرّ الممنوع من الصرف، فانظر: هل دخلت عليه «الـ»؟ وهل هو مضاف؟ إذا لم يكن مقترنًا بـ«الـ» ولا مضافًا، جُر بالفتحة. قارن: «في مساجدَ» بالفتحة، و«في المساجدِ» بالكسرة لدخول «الـ»، و«في مساجدِ المدينةِ» بالكسرة لأن «مساجد» مضاف. «مساجد» مجرور في الأمثلة الثلاثة."
+          },
+          "examples": [
+            {
+              "id": "diptote-with-al",
+              "vocalized": "صَلَّيْتُ فِي الْمَسَاجِدِ",
+              "unvocalized": "صليت في المساجد",
+              "tokens": [
+                {
+                  "text": "المساجد",
+                  "vocalized": "الْمَسَاجِدِ",
+                  "start": 8,
+                  "end": 15,
+                  "role": {
+                    "en": "Noun governed by the preposition في",
+                    "ar": "اسم مجرور بحرف الجر «في»"
+                  },
+                  "grammarState": "jarr",
+                  "grammaticalSign": {
+                    "en": "Kasra because it has ال",
+                    "ar": "الكسرة لاقترانه بـ«الـ»"
+                  },
+                  "ending": "ِ",
+                  "reason": {
+                    "en": "The noun is still a diptote and still in jarr. With ال, its jarr sign is kasra.",
+                    "ar": "الاسم ممنوع من الصرف ومجرور، لكن اقترانه بـ«الـ» يوجب الكسرة علامةً للجر."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "diptote-in-idafa",
+              "vocalized": "صَلَّيْتُ فِي مَسَاجِدِ الْمَدِينَةِ",
+              "unvocalized": "صليت في مساجد المدينة",
+              "tokens": [
+                {
+                  "text": "مساجد",
+                  "vocalized": "مَسَاجِدِ",
+                  "start": 8,
+                  "end": 13,
+                  "role": {
+                    "en": "Mudaf governed by the preposition في",
+                    "ar": "مضاف مجرور بحرف الجر «في»"
+                  },
+                  "grammarState": "jarr",
+                  "grammaticalSign": {
+                    "en": "Kasra because it is mudaf",
+                    "ar": "الكسرة لوقوعه مضافًا"
+                  },
+                  "ending": "ِ",
+                  "reason": {
+                    "en": "مساجد is the first term of an idafa, so it takes kasra in jarr.",
+                    "ar": "«مساجد» مضاف إلى «المدينة»، ولذلك جُر بالكسرة."
+                  }
+                },
+                {
+                  "text": "المدينة",
+                  "vocalized": "الْمَدِينَةِ",
+                  "start": 14,
+                  "end": 21,
+                  "role": {
+                    "en": "Mudaf ilayh",
+                    "ar": "مضاف إليه"
+                  },
+                  "grammarState": "jarr",
+                  "grammaticalSign": {
+                    "en": "Kasra",
+                    "ar": "الكسرة"
+                  },
+                  "ending": "ِ",
+                  "reason": {
+                    "en": "The second term of an idafa is in jarr.",
+                    "ar": "المضاف إليه مجرور."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "recognize-common-forms",
+          "type": "ruleSummary",
+          "title": {
+            "en": "Recognize examples, not guesses",
+            "ar": "تعرّف إلى الأمثلة ولا تتعجّل الحكم"
+          },
+          "body": {
+            "en": "مساجد is an example of a broken plural on a common صيغة منتهى الجموع pattern, and أحمد is a familiar proper name with two causes of منع الصرف. Other words need their own grammatical analysis; do not decide from “it is a name” or “it is a broken plural” alone. The Ājurrūmiyya states that fatha marks jarr for the noun that does not decline fully. The rule about ال and idafa is a qualification explained in later grammatical commentaries.",
+            "ar": "«مساجد» مثال على صيغة منتهى الجموع، و«أحمد» علم اجتمع فيه سببان لمنع الصرف. وتحتاج الكلمات الأخرى إلى نظر في صيغتها وسبب الحكم؛ فلا يكفي أن نقول: هذا علم، أو هذا جمع تكسير. ونصّت الآجرومية على أن الفتحة تكون علامة للخفض في الاسم الذي لا ينصرف، وتُذكر أحوال اقترانه بـ«الـ» والإضافة في الشروح."
+          },
+          "examples": [
+            {
+              "id": "diptote-masajid-without-idafa",
+              "vocalized": "نَظَرْتُ إِلَى مَسَاجِدَ",
+              "unvocalized": "نظرت إلى مساجد",
+              "tokens": [
+                {
+                  "text": "مساجد",
+                  "vocalized": "مَسَاجِدَ",
+                  "start": 9,
+                  "end": 14,
+                  "role": {
+                    "en": "Noun governed by إلى",
+                    "ar": "اسم مجرور بـ«إلى»"
+                  },
+                  "grammarState": "jarr",
+                  "grammaticalSign": {
+                    "en": "Fatha in place of kasra",
+                    "ar": "الفتحة نيابة عن الكسرة"
+                  },
+                  "ending": "َ",
+                  "reason": {
+                    "en": "This diptote has neither ال nor an idafa complement.",
+                    "ar": "هذا الممنوع من الصرف لم يقترن بـ«الـ» ولم يقع مضافًا."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "check-the-case-and-sign",
+          "type": "checkpoint",
+          "title": {
+            "en": "Name the case before its sign",
+            "ar": "حدّد الإعراب قبل علامته"
+          },
+          "body": {
+            "en": "Ask two separate questions: what is the noun's grammatical state, and what sign marks it here? In في مساجدَ, the state is jarr because of في; the sign is fatha because مساجد is a diptote without ال or idafa. Do not call it منصوب just because you see fatha.",
+            "ar": "اسأل سؤالين منفصلين: ما الحالة الإعرابية للاسم؟ وما العلامة التي ظهرت عليه؟ في «في مساجدَ» الحالة جر بسبب «في»، والعلامة فتحة لأن «مساجد» ممنوع من الصرف ولم يقترن بـ«الـ» ولم يُضف. لا تقل إنه منصوب لمجرد ظهور الفتحة."
+          },
+          "examples": []
+        }
+      ],
+      "exercises": [
+        {
+          "id": "lesson-59-rule-01",
+          "type": "matchRule",
+          "prompt": {
+            "en": "When does a diptote take fatha as its jarr sign?",
+            "ar": "متى تكون الفتحة علامة جر الممنوع من الصرف؟"
+          },
+          "options": [
+            {
+              "id": "correct",
+              "label": {
+                "en": "When it has neither ال nor an idafa complement",
+                "ar": "إذا لم يقترن بـ«الـ» ولم يكن مضافًا"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. In this context the diptote is in jarr, and fatha stands in place of kasra.",
+                "ar": "صحيح. يكون الاسم مجرورًا، وتنوب الفتحة عن الكسرة في هذا الموضع."
+              }
+            },
+            {
+              "id": "all-jarr",
+              "label": {
+                "en": "Whenever any noun follows a preposition",
+                "ar": "كلما جاء أي اسم بعد حرف جر"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "Ordinary nouns usually take kasra in jarr. The fatha rule is for a diptote in the specified context.",
+                "ar": "الأصل في كثير من الأسماء أن تجر بالكسرة؛ والفتحة هنا حكم للممنوع من الصرف بشروطه."
+              }
+            },
+            {
+              "id": "nasb",
+              "label": {
+                "en": "Whenever a noun ends in fatha",
+                "ar": "كلما انتهى الاسم بفتحة"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "The ending alone does not determine the case. In this rule, fatha can mark jarr.",
+                "ar": "لا تكفي الحركة وحدها لتحديد الإعراب؛ فالفتحة قد تكون علامة جر في هذا الباب."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-state-02",
+          "type": "identifyState",
+          "prompt": {
+            "en": "In في مساجد, what is the grammatical state of مساجد?",
+            "ar": "ما الحالة الإعرابية لكلمة «مساجد» في «في مساجد»؟"
+          },
+          "options": [
+            {
+              "id": "jarr",
+              "label": {
+                "en": "Jarr",
+                "ar": "جر"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. The preposition في governs مساجد. Its fatha is the sign of jarr here.",
+                "ar": "صحيح. «في» حرف جر، و«مساجد» اسم مجرور، والفتحة علامة جره هنا."
+              }
+            },
+            {
+              "id": "nasb",
+              "label": {
+                "en": "Nasb",
+                "ar": "نصب"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "Fatha does not always mean nasb. The governing preposition makes مساجد jarr.",
+                "ar": "الفتحة لا تعني النصب دائمًا؛ فحرف الجر «في» جعل «مساجد» مجرورة."
+              }
+            },
+            {
+              "id": "raf",
+              "label": {
+                "en": "Raf",
+                "ar": "رفع"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "A noun after في is governed by a preposition, so it is in jarr.",
+                "ar": "الاسم الواقع بعد «في» مجرور بحرف الجر."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-role-03",
+          "type": "identifyRole",
+          "prompt": {
+            "en": "What is أحمد in مَرَرْتُ بِأَحْمَدَ?",
+            "ar": "ما إعراب «أحمد» في «مَرَرْتُ بِأَحْمَدَ»؟"
+          },
+          "options": [
+            {
+              "id": "jarr-name",
+              "label": {
+                "en": "A proper name in jarr, with fatha as its sign",
+                "ar": "علم مجرور وعلامة جره الفتحة"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. The باء governs the name; أحمد is a diptote and takes fatha in this context.",
+                "ar": "صحيح. الباء حرف جر، و«أحمد» ممنوع من الصرف فجر بالفتحة."
+              }
+            },
+            {
+              "id": "nasb-object",
+              "label": {
+                "en": "A direct object in nasb",
+                "ar": "مفعول به منصوب"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "The باء is a preposition, not a verb that makes أحمد a direct object.",
+                "ar": "الباء حرف جر، وليست فعلًا ينصب «أحمد» مفعولًا به."
+              }
+            },
+            {
+              "id": "raf-subject",
+              "label": {
+                "en": "A subject in raf",
+                "ar": "فاعل مرفوع"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "The subject is the attached تاء in مررت; أحمد follows the preposition باء.",
+                "ar": "التاء في «مررت» هي الفاعل، و«أحمد» مجرور بالباء."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-select-04",
+          "type": "selectWord",
+          "prompt": {
+            "en": "Select the diptote that is in jarr with fatha: صليت في مساجد واسعة.",
+            "ar": "اختر الممنوع من الصرف المجرور بالفتحة: صليت في مساجد واسعة."
+          },
+          "options": [
+            {
+              "id": "صليت",
+              "label": {
+                "en": "صليت",
+                "ar": "صليت"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "This is the verb and its attached subject pronoun, not the noun governed by في.",
+                "ar": "هذه كلمة فعلية، وليست الاسم المجرور بحرف «في»."
+              }
+            },
+            {
+              "id": "في",
+              "label": {
+                "en": "في",
+                "ar": "في"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "في is the preposition; the noun after it is the diptote.",
+                "ar": "«في» حرف الجر، والكلمة المطلوبة اسم بعده."
+              }
+            },
+            {
+              "id": "مساجد",
+              "label": {
+                "en": "مساجد",
+                "ar": "مساجد"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. مساجد is governed by في and is a diptote; its jarr sign is fatha.",
+                "ar": "صحيح. «مساجد» اسم مجرور بـ«في»، وهو ممنوع من الصرف فجُر بالفتحة."
+              }
+            },
+            {
+              "id": "واسعة",
+              "label": {
+                "en": "واسعة",
+                "ar": "واسعة"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "This adjective describes the diptote; it is not the noun governed directly by في.",
+                "ar": "هذه صفة تصف الممنوع من الصرف، وليست الاسم المجرور مباشرة بـ«في»."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-vowel-05",
+          "type": "placeVowel",
+          "targetWord": "مساجد",
+          "prompt": {
+            "en": "Choose the final vowel in: صَلَّيْتُ فِي مَسَاجِد… (There is no ال and the noun is not mudaf.)",
+            "ar": "اختر الحركة الأخيرة في «صليت في مساجد…» (لم تدخل «الـ» والاسم غير مضاف)."
+          },
+          "options": [
+            {
+              "id": "damma",
+              "label": {
+                "en": "Damma",
+                "ar": "ضمة"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "في makes the following noun jarr, not raf.",
+                "ar": "«في» تجر الاسم بعدها، فلا يكون مرفوعًا."
+              }
+            },
+            {
+              "id": "fatha",
+              "label": {
+                "en": "Fatha",
+                "ar": "فتحة"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. مساجد is a diptote in jarr and has neither ال nor an idafa complement, so its sign is fatha.",
+                "ar": "صحيح. «مساجد» ممنوع من الصرف مجرور، ولم يقترن بـ«الـ» ولم يُضف، فعلامة جره الفتحة."
+              }
+            },
+            {
+              "id": "kasra",
+              "label": {
+                "en": "Kasra",
+                "ar": "كسرة"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "A diptote takes kasra in jarr when it has ال or is mudaf; neither applies here.",
+                "ar": "يجر الممنوع من الصرف بالكسرة إذا اقترن بـ«الـ» أو أضيف، وليس هذا هو الحال هنا."
+              }
+            },
+            {
+              "id": "sukun",
+              "label": {
+                "en": "Sukun",
+                "ar": "سكون"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "Sukun is not the jarr sign for this noun.",
+                "ar": "السكون ليس علامة جر هذا الاسم."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-rule-06",
+          "type": "matchRule",
+          "prompt": {
+            "en": "What happens to مساجد when it is governed by في and has ال?",
+            "ar": "ما علامة جر «المساجد» إذا سبقها حرف الجر؟"
+          },
+          "options": [
+            {
+              "id": "kasra-al",
+              "label": {
+                "en": "It takes kasra because it has ال",
+                "ar": "تجر بالكسرة لاقترانها بـ«الـ»"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. With ال, the diptote takes kasra in jarr.",
+                "ar": "صحيح. إذا اقترن الممنوع من الصرف بـ«الـ» جُر بالكسرة."
+              }
+            },
+            {
+              "id": "fatha-always",
+              "label": {
+                "en": "It always takes fatha, with or without ال",
+                "ar": "تجر بالفتحة دائمًا سواء اقترنت بـ«الـ» أم لا"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "The fatha sign has exceptions: ال and idafa restore kasra in jarr.",
+                "ar": "للفتحة هنا قيدان؛ فاقتران الاسم بـ«الـ» أو الإضافة يوجب الكسرة."
+              }
+            },
+            {
+              "id": "nasb-al",
+              "label": {
+                "en": "It becomes nasb because it has ال",
+                "ar": "تصير منصوبة بسبب «الـ»"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "The preposition still makes the noun jarr. ال changes the sign, not the case.",
+                "ar": "يبقى الاسم مجرورًا بحرف الجر؛ و«الـ» لا تغيّر الإعراب، وإنما تكون العلامة الكسرة."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-ending-07",
+          "type": "chooseEnding",
+          "prompt": {
+            "en": "Choose the ending for أحمد in: تحدثت مع أحمد…",
+            "ar": "اختر علامة آخر «أحمد» في «تحدثت مع أحمد…»"
+          },
+          "options": [
+            {
+              "id": "fatha",
+              "label": {
+                "en": "أَحْمَدَ",
+                "ar": "أَحْمَدَ"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. مع is a preposition; أحمد is a diptote, so it takes fatha in jarr here.",
+                "ar": "صحيح. «مع» حرف جر، و«أحمد» ممنوع من الصرف فجُر بالفتحة."
+              }
+            },
+            {
+              "id": "kasra",
+              "label": {
+                "en": "أَحْمَدِ",
+                "ar": "أَحْمَدِ"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "This familiar diptote has neither ال nor an idafa complement, so its jarr sign is fatha.",
+                "ar": "«أحمد» هنا ممنوع من الصرف، ولم يقترن بـ«الـ» ولم يُضف، فعلامة جره الفتحة."
+              }
+            },
+            {
+              "id": "damma",
+              "label": {
+                "en": "أَحْمَدُ",
+                "ar": "أَحْمَدُ"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "A noun governed by مع is in jarr, not raf.",
+                "ar": "الاسم بعد «مع» مجرور، وليس مرفوعًا."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-state-08",
+          "type": "identifyState",
+          "prompt": {
+            "en": "In في مساجد المدينة, what is the state of مساجد?",
+            "ar": "ما الحالة الإعرابية لـ«مساجد» في «في مساجد المدينة»؟"
+          },
+          "options": [
+            {
+              "id": "jarr",
+              "label": {
+                "en": "Jarr",
+                "ar": "جر"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. في governs مساجد; its kasra is the jarr sign because it is mudaf.",
+                "ar": "صحيح. «في» تجر «مساجد»، وكسرتها علامة الجر لوقوعه مضافًا."
+              }
+            },
+            {
+              "id": "nasb",
+              "label": {
+                "en": "Nasb",
+                "ar": "نصب"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "The word is still governed by the preposition في, so it is jarr.",
+                "ar": "«مساجد» مسبوق بحرف الجر «في»، فهو مجرور."
+              }
+            },
+            {
+              "id": "raf",
+              "label": {
+                "en": "Raf",
+                "ar": "رفع"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "Being mudaf does not make the noun raf. Its case here comes from في.",
+                "ar": "الإضافة لا تجعل الاسم مرفوعًا؛ فإعرابه هنا الجر بحرف «في»."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-select-09",
+          "type": "selectWord",
+          "prompt": {
+            "en": "In صليت في المساجد, select the noun whose jarr sign is kasra because it has ال.",
+            "ar": "في «صليت في المساجد»، اختر الاسم الممنوع من الصرف الذي جر بالكسرة لاقترانه بـ«الـ»."
+          },
+          "options": [
+            {
+              "id": "صليت",
+              "label": {
+                "en": "صليت",
+                "ar": "صليت"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "This is the verb; find the noun governed by في.",
+                "ar": "هذه كلمة فعلية؛ ابحث عن الاسم المجرور بـ«في»."
+              }
+            },
+            {
+              "id": "في",
+              "label": {
+                "en": "في",
+                "ar": "في"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "في is the preposition, not the noun.",
+                "ar": "«في» حرف جر، وليست الاسم."
+              }
+            },
+            {
+              "id": "المساجد",
+              "label": {
+                "en": "المساجد",
+                "ar": "المساجد"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. The noun is in jarr and, with ال, takes kasra.",
+                "ar": "صحيح. الاسم مجرور، ولما اقترن بـ«الـ» كانت علامة جره الكسرة."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-vowel-10",
+          "type": "placeVowel",
+          "targetWord": "أحمد",
+          "prompt": {
+            "en": "Choose the final vowel: مَرَرْتُ بِأَحْمَد…",
+            "ar": "اختر الحركة الأخيرة في «مررت بأحمد…»"
+          },
+          "options": [
+            {
+              "id": "damma",
+              "label": {
+                "en": "Damma",
+                "ar": "ضمة"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "The باء governs أحمد in jarr, so it cannot be marked raf here.",
+                "ar": "الباء تجر «أحمد»، فلا يكون مرفوعًا في هذا المثال."
+              }
+            },
+            {
+              "id": "fatha",
+              "label": {
+                "en": "Fatha",
+                "ar": "فتحة"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. أحمد is a diptote proper name and has neither ال nor idafa here.",
+                "ar": "صحيح. «أحمد» علم ممنوع من الصرف، ولم يقترن بـ«الـ» ولم يُضف."
+              }
+            },
+            {
+              "id": "kasra",
+              "label": {
+                "en": "Kasra",
+                "ar": "كسرة"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "The usual kasra is replaced by fatha for this diptote in this context.",
+                "ar": "تنوب الفتحة عن الكسرة في جر هذا الممنوع من الصرف في هذا الموضع."
+              }
+            },
+            {
+              "id": "sukun",
+              "label": {
+                "en": "Sukun",
+                "ar": "سكون"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "Sukun does not mark this noun's jarr.",
+                "ar": "السكون ليس علامة جر هذا الاسم."
+              }
+            }
+          ]
+        }
+      ],
+      "repeatExercises": [
+        {
+          "id": "lesson-59-repeat-rule-01",
+          "type": "matchRule",
+          "prompt": {
+            "en": "What two conditions restore kasra in the jarr of a diptote?",
+            "ar": "ما الحالان اللذان يعود فيهما الممنوع من الصرف إلى الجر بالكسرة؟"
+          },
+          "options": [
+            {
+              "id": "correct",
+              "label": {
+                "en": "Having ال or being mudaf",
+                "ar": "اقترانه بـ«الـ» أو وقوعه مضافًا"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. Either ال or idafa makes kasra the jarr sign.",
+                "ar": "صحيح. إذا اقترن بـ«الـ» أو أضيف جُر بالكسرة."
+              }
+            },
+            {
+              "id": "tanwin",
+              "label": {
+                "en": "Being indefinite and taking tanwin",
+                "ar": "كونه نكرة منونة"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "A diptote does not take tanwin whether definite or indefinite. Being indefinite does not restore kasra.",
+                "ar": "الممنوع من الصرف لا ينوّن، معرفةً كان أو نكرةً؛ ولا يعيد التنكير إليه الكسرة."
+              }
+            },
+            {
+              "id": "preposition",
+              "label": {
+                "en": "Following any preposition",
+                "ar": "وقوعه بعد أي حرف جر"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "A preposition causes jarr, but ال or idafa determines whether this diptote uses kasra.",
+                "ar": "حرف الجر يسبب الجر، أما علامة الكسرة فتكون هنا مع «الـ» أو الإضافة."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-state-02",
+          "type": "identifyState",
+          "prompt": {
+            "en": "In نظرت إلى مساجد, what is the state of مساجد?",
+            "ar": "ما الحالة الإعرابية لـ«مساجد» في «نظرت إلى مساجد»؟"
+          },
+          "options": [
+            {
+              "id": "jarr",
+              "label": {
+                "en": "Jarr",
+                "ar": "جر"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. إلى governs the noun; fatha is its jarr sign as a diptote.",
+                "ar": "صحيح. «إلى» تجر الاسم، والفتحة علامة جره لأنه ممنوع من الصرف."
+              }
+            },
+            {
+              "id": "nasb",
+              "label": {
+                "en": "Nasb",
+                "ar": "نصب"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "The ending is fatha, but the governing preposition makes the noun jarr.",
+                "ar": "آخره فتحة، لكن العامل «إلى» يجره؛ فالفتحة علامة جر هنا."
+              }
+            },
+            {
+              "id": "raf",
+              "label": {
+                "en": "Raf",
+                "ar": "رفع"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "A noun following إلى is in jarr.",
+                "ar": "الاسم الواقع بعد «إلى» مجرور."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-role-03",
+          "type": "identifyRole",
+          "prompt": {
+            "en": "In سَافَرْتُ إِلَى إِبْرَاهِيمَ, what is إبراهيم?",
+            "ar": "ما إعراب «إبراهيم» في «سافرت إلى إبراهيمَ»؟"
+          },
+          "options": [
+            {
+              "id": "jarr-name",
+              "label": {
+                "en": "A proper name in jarr, marked with fatha",
+                "ar": "علم مجرور وعلامة جره الفتحة"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. إلى governs إبراهيم; this familiar diptote name takes fatha in jarr here.",
+                "ar": "صحيح. «إلى» تجر «إبراهيم»، وهو ممنوع من الصرف فجُر بالفتحة."
+              }
+            },
+            {
+              "id": "nasb-object",
+              "label": {
+                "en": "A direct object in nasb",
+                "ar": "مفعول به منصوب"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "إبراهيم follows the preposition إلى, so it is not a direct object.",
+                "ar": "«إبراهيم» واقع بعد حرف الجر «إلى»، وليس مفعولًا به."
+              }
+            },
+            {
+              "id": "raf",
+              "label": {
+                "en": "A subject in raf",
+                "ar": "فاعل مرفوع"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "The subject is the attached تاء in سافرت; إبراهيم is governed by إلى.",
+                "ar": "التاء في «سافرت» هي الفاعل، و«إبراهيم» مجرور بـ«إلى»."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-select-04",
+          "type": "selectWord",
+          "prompt": {
+            "en": "Select the diptote governed by إلى: نظرت إلى مساجد واسعة.",
+            "ar": "اختر الممنوع من الصرف المجرور بـ«إلى»: نظرت إلى مساجد واسعة."
+          },
+          "options": [
+            {
+              "id": "نظرت",
+              "label": {
+                "en": "نظرت",
+                "ar": "نظرت"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "This is the verb and its subject; the requested noun follows إلى.",
+                "ar": "هذه كلمة فعلية مع فاعلها؛ والاسم المطلوب بعد «إلى»."
+              }
+            },
+            {
+              "id": "إلى",
+              "label": {
+                "en": "إلى",
+                "ar": "إلى"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "إلى is the preposition; choose the noun it governs.",
+                "ar": "«إلى» حرف جر؛ اختر الاسم الذي يجره."
+              }
+            },
+            {
+              "id": "مساجد",
+              "label": {
+                "en": "مساجد",
+                "ar": "مساجد"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. مساجد is the diptote noun governed by إلى.",
+                "ar": "صحيح. «مساجد» هو الاسم الممنوع من الصرف المجرور بـ«إلى»."
+              }
+            },
+            {
+              "id": "واسعة",
+              "label": {
+                "en": "واسعة",
+                "ar": "واسعة"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "This is an adjective describing the noun, not the noun governed by إلى.",
+                "ar": "هذه صفة للاسم، وليست الاسم المجرور بـ«إلى»."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-vowel-05",
+          "type": "placeVowel",
+          "targetWord": "مصابيح",
+          "prompt": {
+            "en": "Choose the final vowel: نَظَرْتُ إِلَى مَصَابِيح… (There is no ال and the noun is not mudaf.)",
+            "ar": "اختر الحركة الأخيرة في «نظرت إلى مصابيح…» (لم تدخل «الـ» والاسم غير مضاف)."
+          },
+          "options": [
+            {
+              "id": "damma",
+              "label": {
+                "en": "Damma",
+                "ar": "ضمة"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "إلى governs the noun in jarr, not raf.",
+                "ar": "«إلى» تجر الاسم، فلا يكون مرفوعًا."
+              }
+            },
+            {
+              "id": "fatha",
+              "label": {
+                "en": "Fatha",
+                "ar": "فتحة"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. مصابيح follows a صيغة منتهى الجموع pattern and has neither ال nor an idafa complement here.",
+                "ar": "صحيح. «مصابيح» على صيغة منتهى الجموع، ولم يقترن بـ«الـ» ولم يضف هنا، فيجر بالفتحة."
+              }
+            },
+            {
+              "id": "kasra",
+              "label": {
+                "en": "Kasra",
+                "ar": "كسرة"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "This diptote takes kasra in jarr when it has ال or is mudaf; neither applies.",
+                "ar": "يجر هذا الممنوع من الصرف بالكسرة مع «الـ» أو الإضافة، ولا واحدة منهما هنا."
+              }
+            },
+            {
+              "id": "sukun",
+              "label": {
+                "en": "Sukun",
+                "ar": "سكون"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "Sukun is not the jarr sign for مصابيح.",
+                "ar": "السكون ليس علامة جر «مصابيح»."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-rule-06",
+          "type": "matchRule",
+          "prompt": {
+            "en": "Which analysis is correct for في المساجدِ?",
+            "ar": "أي إعراب صحيح لكلمة «المساجدِ» في «في المساجدِ»؟"
+          },
+          "options": [
+            {
+              "id": "jarr-kasra",
+              "label": {
+                "en": "It is in jarr, marked by kasra because it has ال",
+                "ar": "مجرورة وعلامة جرها الكسرة لاقترانها بـ«الـ»"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. The preposition makes it jarr; ال lets this diptote take kasra.",
+                "ar": "صحيح. حرف الجر يجعلها مجرورة، واقترانها بـ«الـ» يجعل العلامة الكسرة."
+              }
+            },
+            {
+              "id": "nasb-fatha",
+              "label": {
+                "en": "It is in nasb because its original form is a diptote",
+                "ar": "منصوبة لأن أصلها ممنوع من الصرف"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "The preposition في governs the noun in jarr; its diptote status does not make it nasb.",
+                "ar": "«في» تجر الاسم؛ ومنعه من الصرف لا يحوله إلى منصوب."
+              }
+            },
+            {
+              "id": "raf-damma",
+              "label": {
+                "en": "It is in raf because it has ال",
+                "ar": "مرفوعة لاقترانها بـ«الـ»"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "ال does not change the case. The noun remains governed by في.",
+                "ar": "«الـ» لا تغيّر الإعراب؛ فالاسم يظل مجرورًا بـ«في»."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-ending-07",
+          "type": "chooseEnding",
+          "prompt": {
+            "en": "Choose the ending for إبراهيم in: سافرت إلى إبراهيم…",
+            "ar": "اختر حركة آخر «إبراهيم» في «سافرت إلى إبراهيم…»"
+          },
+          "options": [
+            {
+              "id": "fatha",
+              "label": {
+                "en": "إِبْرَاهِيمَ",
+                "ar": "إِبْرَاهِيمَ"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. إلى governs the name in jarr; as a diptote it takes fatha here.",
+                "ar": "صحيح. «إلى» تجر الاسم، و«إبراهيم» ممنوع من الصرف فجُر بالفتحة."
+              }
+            },
+            {
+              "id": "kasra",
+              "label": {
+                "en": "إِبْرَاهِيمِ",
+                "ar": "إِبْرَاهِيمِ"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "In this context the diptote has neither ال nor idafa, so its jarr sign is fatha.",
+                "ar": "هذا الممنوع من الصرف لم يقترن بـ«الـ» ولم يضف، فعلامة جره الفتحة."
+              }
+            },
+            {
+              "id": "damma",
+              "label": {
+                "en": "إِبْرَاهِيمُ",
+                "ar": "إِبْرَاهِيمُ"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "The preposition إلى governs the name in jarr, not raf.",
+                "ar": "حرف الجر «إلى» يجر الاسم، ولا يرفعه."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-state-08",
+          "type": "identifyState",
+          "prompt": {
+            "en": "In في المساجد, what is the grammatical state of المساجد?",
+            "ar": "ما الحالة الإعرابية لكلمة «المساجد» في «في المساجد»؟"
+          },
+          "options": [
+            {
+              "id": "jarr",
+              "label": {
+                "en": "Jarr",
+                "ar": "جر"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. The preposition governs it; kasra is the jarr sign because the noun has ال.",
+                "ar": "صحيح. حرف الجر يجر الاسم، والكسرة علامة الجر لاقترانه بـ«الـ»."
+              }
+            },
+            {
+              "id": "nasb",
+              "label": {
+                "en": "Nasb",
+                "ar": "نصب"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "Kasra here is a jarr sign, and the preposition في confirms the state.",
+                "ar": "الكسرة هنا علامة جر، ووجود حرف الجر «في» يؤكد ذلك."
+              }
+            },
+            {
+              "id": "raf",
+              "label": {
+                "en": "Raf",
+                "ar": "رفع"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "A noun after في is in jarr.",
+                "ar": "الاسم بعد «في» مجرور."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-select-09",
+          "type": "selectWord",
+          "prompt": {
+            "en": "Select أحمد in the example where it is in jarr: سافرت إلى أحمد.",
+            "ar": "اختر كلمة «أحمد» المجرورة في المثال: سافرت إلى أحمد."
+          },
+          "options": [
+            {
+              "id": "سافرت",
+              "label": {
+                "en": "سافرت",
+                "ar": "سافرت"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "This is the verb; the noun governed by باء follows it.",
+                "ar": "هذه كلمة فعلية؛ والاسم المجرور بالباء بعدها."
+              }
+            },
+            {
+              "id": "إلى",
+              "label": {
+                "en": "إلى",
+                "ar": "إلى"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "إلى is the preposition; select the noun governed by it.",
+                "ar": "«إلى» حرف جر؛ اختر الاسم المجرور به."
+              }
+            },
+            {
+              "id": "أحمد",
+              "label": {
+                "en": "أحمد",
+                "ar": "أحمد"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. أحمد follows the preposition إلى and takes fatha as a diptote.",
+                "ar": "صحيح. «أحمد» مجرور بـ«إلى»، وعلامة جره الفتحة لأنه ممنوع من الصرف."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson-59-vowel-10",
+          "type": "placeVowel",
+          "targetWord": "مصابيح",
+          "prompt": {
+            "en": "Choose the final vowel in: نظرت إلى مصابيح… (There is no ال and the noun is not mudaf.)",
+            "ar": "اختر الحركة الأخيرة في «نظرت إلى مصابيح…» (لم تدخل «الـ» والاسم غير مضاف)."
+          },
+          "options": [
+            {
+              "id": "damma",
+              "label": {
+                "en": "Damma",
+                "ar": "ضمة"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "The preposition إلى makes the noun jarr.",
+                "ar": "حرف الجر «إلى» يجر الاسم."
+              }
+            },
+            {
+              "id": "fatha",
+              "label": {
+                "en": "Fatha",
+                "ar": "فتحة"
+              },
+              "isCorrect": true,
+              "feedback": {
+                "en": "Correct. This diptote is not mudaf and has no ال, so fatha marks its jarr.",
+                "ar": "صحيح. هذا ممنوع من الصرف غير مضاف ولا مقترن بـ«الـ»، فيجر بالفتحة."
+              }
+            },
+            {
+              "id": "kasra",
+              "label": {
+                "en": "Kasra",
+                "ar": "كسرة"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "Kasra would be used if the diptote had ال or were mudaf.",
+                "ar": "تكون الكسرة إذا اقترن الممنوع من الصرف بـ«الـ» أو وقع مضافًا."
+              }
+            },
+            {
+              "id": "sukun",
+              "label": {
+                "en": "Sukun",
+                "ar": "سكون"
+              },
+              "isCorrect": false,
+              "feedback": {
+                "en": "Sukun is not the jarr sign in this example.",
+                "ar": "السكون ليس علامة الجر في هذا المثال."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "ajurrumiyya-original",
+          "title": {
+            "en": "Al-Ajurrumiyya",
+            "ar": "الآجرومية"
+          },
+          "author": {
+            "en": "Ibn Ajurrum",
+            "ar": "ابن آجروم"
+          },
+          "url": "https://archive.org/details/al_ajurrumiyyah",
+          "licenseStatus": "publicDomain",
+          "citation": {
+            "en": "The curriculum draws on selected grammatical concepts and traditional terminology in this public-domain work. Ebaid LLC prepared the app’s original lesson explanations, examples, and exercises.",
+            "ar": "استند إعداد المنهج إلى مفاهيم نحوية مختارة ومصطلحات تراثية في هذا المتن المتاح ضمن الملكية العامة. أما شروح الدروس وأمثلتها وتمارينها فأعدّتها Ebaid LLC، وهي مواد تعليمية أصلية."
+          }
+        },
+        {
+          "id": "mutammima-diptote-conditions",
+          "title": {
+            "en": "Supplement to Al-Ajurrumiyya (al-Mutammima)",
+            "ar": "متممة الآجرومية"
+          },
+          "author": {
+            "en": "Shams al-Din Muhammad al-Ru'ayni",
+            "ar": "شمس الدين محمد الرعيني"
+          },
+          "url": "https://ar.wikisource.org/wiki/صفحة:متممة_الآجرومية_ع.pdf/8",
+          "licenseStatus": "publicDomain",
+          "citation": {
+            "en": "Consulted for the qualification that a diptote takes kasra when prefixed with ال or in idafa. The lesson paraphrases the rule and uses original examples.",
+            "ar": "رُجع إليه في قيد جر الممنوع من الصرف بالكسرة إذا اقترن بـ«الـ» أو أضيف. صيغت القاعدة بألفاظ الدرس وأمثلته الأصلية."
+          }
+        },
+        {
+          "id": "arabic-grammar-original-content",
+          "title": {
+            "en": "Original إعراب lesson content",
+            "ar": "المحتوى الأصلي لدروس إعراب"
+          },
+          "author": {
+            "en": "Ebaid LLC",
+            "ar": "Ebaid LLC"
+          },
+          "url": null,
+          "licenseStatus": "original",
+          "citation": {
+            "en": "All explanations, examples, translations, feedback, and exercise wording in this lesson were written for this application.",
+            "ar": "كُتبت جميع الشروح والأمثلة والترجمات والتعليقات وصياغات التمارين في هذا الدرس خصيصًا لهذا التطبيق."
+          }
+        }
+      ],
+      "review": {
+        "status": "pendingReview",
+        "contentVersion": "0.1.0",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Unreviewed author draft. Requires qualified Arabic grammar teacher review in Arabic and English before release."
+      },
+      "mindMap": {
+        "center": {
+          "en": "Diptotes",
+          "ar": "الممنوع من الصرف"
+        },
+        "branches": [
+          {
+            "label": {
+              "en": "Core behavior",
+              "ar": "الأصل في حكمه"
+            },
+            "detail": {
+              "en": "No tanwin in either the definite or indefinite form; fatha can mark jarr in the specified context.",
+              "ar": "لا يقبل التنوين، معرفةً كان أو نكرةً، وقد تكون الفتحة علامة جره بشروط."
+            },
+            "examples": [
+              "مَرَرْتُ بِأَحْمَدَ",
+              "فِي مَسَاجِدَ"
+            ]
+          },
+          {
+            "label": {
+              "en": "With ال",
+              "ar": "مع «الـ»"
+            },
+            "detail": {
+              "en": "The diptote takes kasra in jarr when joined to ال.",
+              "ar": "يجر بالكسرة إذا اقترن بـ«الـ»."
+            },
+            "examples": [
+              "فِي الْمَسَاجِدِ"
+            ]
+          },
+          {
+            "label": {
+              "en": "In idafa",
+              "ar": "في الإضافة"
+            },
+            "detail": {
+              "en": "A diptote that is mudaf takes kasra in jarr.",
+              "ar": "يجر بالكسرة إذا وقع مضافًا."
+            },
+            "examples": [
+              "فِي مَسَاجِدِ الْمَدِينَةِ"
+            ]
+          },
+          {
+            "label": {
+              "en": "Keep case and sign separate",
+              "ar": "فرّق بين الإعراب والعلامة"
+            },
+            "detail": {
+              "en": "Fatha can be the sign of jarr; it does not automatically mean nasb.",
+              "ar": "قد تكون الفتحة علامة جر، فلا تعني النصب دائمًا."
+            },
+            "examples": [
+              "فِي مَسَاجِدَ"
+            ]
+          },
+          {
+            "label": {
+              "en": "Familiar examples",
+              "ar": "أمثلة مشهورة"
+            },
+            "detail": {
+              "en": "مساجد follows a common صيغة منتهى الجموع pattern; أحمد is a familiar diptote name.",
+              "ar": "«مساجد» من صيغة منتهى الجموع، و«أحمد» علم ممنوع من الصرف."
+            },
+            "examples": [
+              "إِلَى مَسَاجِدَ",
+              "بِأَحْمَدَ"
             ]
           }
         ]
