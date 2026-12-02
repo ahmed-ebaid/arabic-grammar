@@ -273,8 +273,8 @@
             "ar": "الحالات الإعرابية الأربع وعلاماتها"
           },
           "body": {
-            "en": "I'rab has four states, each with an original sign: raf with damma, nasb with fatha, jarr with kasra, and jazm with sukun. Nouns and present-tense verbs share raf and nasb; jarr belongs to nouns only, and jazm to present-tense verbs only. When a word is inflected (مُعْرَب), the sign appears on its last letter, as in سلَّمتُ على الطالبِ and لم يكتبْ. When a word is indeclinable (مَبْنِيّ), its ending stays fixed, and we say it is in the position of raf, nasb, or jarr, as in جاءَ هذا. In later lessons you will meet other signs that stand in for these original ones.",
-            "ar": "للإعراب أربع حالات، ولكل حالة علامة أصلية: فالرفع علامته الأصلية الضمة، والنصب علامته الأصلية الفتحة، والجر علامته الأصلية الكسرة، والجزم علامته الأصلية السكون. ويشترك الاسم والفعل المضارع في الرفع والنصب، أما الجر فيختص بالاسم، والجزم يختص بالفعل المضارع. فإذا كانت الكلمة مُعْرَبة ظهرت العلامة على آخرها، مثل «سلَّمتُ على الطالبِ» و«لم يكتبْ». وإذا كانت مَبْنِيّة لزم آخرها حالةً واحدة، وقلنا إنها في محل رفع أو نصب أو جر، مثل «جاءَ هذا». وستتعرَّف في دروس لاحقة علاماتٍ أخرى تنوب عن هذه العلامات الأصلية."
+            "en": "I'rab has four states, each with an original sign: raf with damma, nasb with fatha, jarr with kasra, and jazm with sukun. Nouns and present-tense verbs share raf and nasb; jarr belongs to nouns only, and jazm to present-tense verbs only. When a word is inflected (مُعْرَب), the sign may be visible on its last letter, as in سلَّمتُ على الطالبِ and لم يكتبْ. When a word is indeclinable (مَبْنِيّ), its ending stays fixed, and we say it is in the position of raf, nasb, or jarr, as in جاءَ هذا. Some inflected words have an estimated sign that is not pronounced, as with the final alif in موسى. In later lessons you will meet other signs that stand in for these original ones.",
+            "ar": "للإعراب أربع حالات، ولكل حالة علامة أصلية: فالرفع علامته الأصلية الضمة، والنصب علامته الأصلية الفتحة، والجر علامته الأصلية الكسرة، والجزم علامته الأصلية السكون. ويشترك الاسم والفعل المضارع في الرفع والنصب، أما الجر فيختص بالاسم، والجزم يختص بالفعل المضارع. فإذا كانت الكلمة مُعْرَبة قد تظهر العلامة على آخرها، مثل «سلَّمتُ على الطالبِ» و«لم يكتبْ». وإذا كانت مَبْنِيّة لزم آخرها حالةً واحدة، وقلنا إنها في محل رفع أو نصب أو جر، مثل «جاءَ هذا». وقد تكون علامة الإعراب مقدَّرة لا تظهر في النطق، مثل الحركات على ألف «موسى». وستتعرَّف في دروس لاحقة علاماتٍ أخرى تنوب عن هذه العلامات الأصلية."
           },
           "examples": []
         }
@@ -1235,11 +1235,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 18a38b9d20dffec59512fe981cabe1b527d24a86eb2e87613e71fc1aed0a7510."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "mindMap": {
         "center": {
@@ -1562,8 +1562,8 @@
             "ar": "تنبيه"
           },
           "body": {
-            "en": "A preposition such as في is a particle. The noun after it is in jarr, as in جلست في البيت (I sat in the house). This pattern will help you choose kasra even when it is not written.",
-            "ar": "«في» حرف جر، والاسم بعده مجرور، مثل: «جلست في البيت». سيساعدك هذا النمط على اختيار الكسرة ولو لم تكن مكتوبة."
+            "en": "A preposition such as في is a particle. The noun after it is in jarr, as in جلست في البيت (I sat in the house). In this example, the jarr sign is kasra even when it is not written. Other nouns can have a different sign, as in إلى أحمدَ.",
+            "ar": "«في» حرف جر، والاسم بعده مجرور، مثل: «جلست في البيت». في هذا المثال علامة الجر الكسرة ولو لم تُكتب. وقد تختلف العلامة في أسماء أخرى، مثل «إلى أحمدَ»."
           },
           "examples": []
         },
@@ -2093,11 +2093,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 7f8d942c1116e2afb472455054a138de08b8b115a73bbd519e97779958f63cc5."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "repeatExercises": [
         {
@@ -3381,11 +3381,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 05b2b16e73132e68edfc33a66a9f07008e223683eff940edfc880d0afaf1311f."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "repeatExercises": [
         {
@@ -3903,8 +3903,8 @@
               "ar": "علامة الرفع"
             },
             "detail": {
-              "en": "Both topic and predicate show raf with damma on the last letter.",
-              "ar": "يظهر رفع المبتدأ والخبر بالضمة على الحرف الأخير."
+              "en": "In the simple examples below, the topic and single-word predicate show raf with damma. A phrase can also be the predicate, and some signs are estimated.",
+              "ar": "في الأمثلة البسيطة الآتية تظهر ضمة الرفع على المبتدأ والخبر المفرد. وقد يكون الخبر شبه جملة، وقد تكون العلامة مقدَّرة."
             },
             "children": [
               {
@@ -4173,8 +4173,8 @@
             "ar": "جملة فعلية أم اسمية؟"
           },
           "body": {
-            "en": "Look at the first word. If the sentence begins with a verb, as in نجح الطالب, it is a verbal sentence, and the noun the verb is attributed to is its subject (fa'il). If it begins with a noun, as in الطالب ناجح, it is a nominal sentence made of a mubtada and a khabar (lesson 3). The subject and the mubtada are both in raf, so the ending alone does not show the role; the order of the sentence does. The past verb itself is mabni on fatha: its ending never changes to match the subject.",
-            "ar": "انظر إلى الكلمة الأولى: إذا بدأت الجملة بفعل، مثل «نجح الطالب»، فهي جملة فعلية، والاسم الذي أُسند إليه الفعل فاعل. وإذا بدأت باسم، مثل «الطالب ناجح»، فهي جملة اسمية من مبتدأ وخبر (الدرس الثالث). والفاعل والمبتدأ كلاهما مرفوع، فالحركة وحدها لا تكشف الموقع، وإنما يكشفه ترتيب الجملة. أما الفعل الماضي نفسه فمبني على الفتح، لا يتغير آخره ليوافق حركة الفاعل."
+            "en": "Look at the first word. If the sentence begins with a verb, as in نجح الطالب, it is a verbal sentence, and the noun the verb is attributed to is its subject (fa'il). If it begins with a noun, as in الطالب ناجح, it is a nominal sentence made of a mubtada and a khabar (lesson 3). The subject and the mubtada are both in raf, so the ending alone does not show the role; the order of the sentence does. In نجحَ, the past verb is mabni on fatha; it does not take the subject's damma. Past verbs are indeclinable, but their building sign can differ when a pronoun is attached, as in كتبْتُ and كتبُوا.",
+            "ar": "انظر إلى الكلمة الأولى: إذا بدأت الجملة بفعل، مثل «نجح الطالب»، فهي جملة فعلية، والاسم الذي أُسند إليه الفعل فاعل. وإذا بدأت باسم، مثل «الطالب ناجح»، فهي جملة اسمية من مبتدأ وخبر (الدرس الثالث). والفاعل والمبتدأ كلاهما مرفوع، فالحركة وحدها لا تكشف الموقع، وإنما يكشفه ترتيب الجملة. أما «نجحَ» ففعل ماضٍ مبني على الفتح، ولا يأخذ ضمة الفاعل. والفعل الماضي مبني، لكن علامة بنائه قد تختلف عند اتصال ضمير به، كما في «كتبْتُ» و«كتبُوا»."
           },
           "examples": []
         }
@@ -4404,8 +4404,8 @@
               },
               "isCorrect": false,
               "feedback": {
-                "en": "No. A past verb is mabni on fatha; its ending does not change to match the subject's damma.",
-                "ar": "لا؛ لأن الفعل الماضي مبني على الفتح، فلا يتغير آخره ليوافق ضمة الفاعل."
+                "en": "No. The past verbs in these examples are built on fatha; they do not take the subject's damma.",
+                "ar": "لا؛ الفعلان الماضيان في هذين المثالين مبنيان على الفتح، ولا يأخذان ضمة الفاعل."
               }
             },
             {
@@ -4679,11 +4679,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 83b2da96eb235661cb18b906286c73980b7c65cd951231d02a3d2605cf581fac."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "repeatExercises": [
         {
@@ -4910,8 +4910,8 @@
               },
               "isCorrect": false,
               "feedback": {
-                "en": "No. A past verb is mabni on fatha; it does not take the subject's damma.",
-                "ar": "لا؛ لأن الفعل الماضي مبني على الفتح، ولا يأخذ ضمة الفاعل."
+                "en": "No. The past verbs in these examples are built on fatha; they do not take the subject's damma.",
+                "ar": "لا؛ الفعلان الماضيان في هذين المثالين مبنيان على الفتح، ولا يأخذان ضمة الفاعل."
               }
             },
             {
@@ -5160,8 +5160,8 @@
               "ar": "الفعل"
             },
             "detail": {
-              "en": "A word for an event in time; the past verb is mabni on fatha, so its ending does not change with the subject.",
-              "ar": "كلمة تدل على حدث في زمن، والفعل الماضي مبني على الفتح، فلا يتغير آخره بتغير الفاعل."
+              "en": "A verb denotes an event in time. In نجحَ the past verb is built on fatha; attached pronouns can change its building sign.",
+              "ar": "الفعل يدل على حدث في زمن. في «نجحَ» بُني الماضي على الفتح، وقد تختلف علامة بنائه عند اتصال ضمير به."
             },
             "examples": [
               "كَتَبَ",
@@ -5970,11 +5970,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 4cd88871c72e91e6262ee54e6d72fc39269c760fb11ccca695b9afd7b59027bf."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "repeatExercises": [
         {
@@ -6464,8 +6464,8 @@
                   "ar": "الفعل"
                 },
                 "detail": {
-                  "en": "The past verb is built on fatha; its ending does not change.",
-                  "ar": "الفعل الماضي مبني على الفتح، لا تتغير حركة آخره."
+                  "en": "The past verbs فَتَحَ and شَرِبَ are built on fatha; an attached pronoun can change the building sign.",
+                  "ar": "الفعلان الماضيان «فَتَحَ» و«شَرِبَ» مبنيان على الفتح؛ وقد تختلف علامة البناء عند اتصال ضمير."
                 },
                 "examples": [
                   "فَتَحَ",
@@ -6701,7 +6701,7 @@
                   "ending": "َ",
                   "reason": {
                     "en": "This regular past-tense verb is built on fatha.",
-                    "ar": "لأن الفعل الماضي مبني على الفتح."
+                    "ar": "الفعل الماضي في هذا المثال مبني على الفتح."
                   }
                 },
                 {
@@ -6786,8 +6786,8 @@
             "ar": "حروف جر تتصل بالاسم"
           },
           "body": {
-            "en": "Besides separate prepositions (في، من، إلى، على، عن), three prepositions are single letters written joined to the noun: the ba (بالقلم = with the pen), the lam (للطالب = for the student), and the kaf (كالبدر = like the full moon). Look at the start of the word: بالقلم is بـ + القلم, so read بِالقَلَمِ. With the lam, the alif of الـ drops in writing: لـ + الطالب = للطالب, read لِلطَّالِبِ. Watch out: the noun after a preposition is in jarr even when, in meaning, it is the one who receives the action. In سَلَّمَ الطَّالِبُ عَلَى المُدِيرِ the principal is the one greeted, yet المدير is in jarr, not nasb. The preposition affects only the noun right after it: in كَتَبَ الطَّالِبُ الدَّرْسَ بِالقَلَمِ the subject stays in raf, the object stays in nasb, and only القلم is in jarr.",
-            "ar": "إلى جانب حروف الجر المنفصلة «في، ومِن، وإلى، وعلى، وعن»، هناك حروف جر من حرف واحد تُكتب متصلة بالاسم: الباء في «بالقلم»، واللام في «للطالب»، والكاف في «كالبدر». فانظر إلى أول الكلمة: «بالقلم» هي الباء + «القلم»، فنقرأ «بِالقَلَمِ». ومع اللام تُحذف ألف «الـ» في الكتابة: لـ + الطالب = «للطالب»، ونقرأ «لِلطَّالِبِ». وانتبه: الاسم بعد حرف الجر مجرور ولو كان في المعنى هو الذي وقع عليه الفعل؛ ففي «سَلَّمَ الطَّالِبُ عَلَى المُدِيرِ» المدير هو الذي سُلِّم عليه، ومع ذلك فهو مجرور لا منصوب. وحرف الجر لا يؤثر إلا في الاسم الذي بعده مباشرة؛ ففي «كَتَبَ الطَّالِبُ الدَّرْسَ بِالقَلَمِ» يبقى الفاعل مرفوعًا، والمفعول به منصوبًا، ويُجر «القلم» وحده."
+            "en": "Besides separate prepositions (في، من، إلى، على، عن), three prepositions are single letters written joined to the noun: the ba (بالقلم = with the pen), the lam (للطالب = for the student), and the kaf (كالبدر = like the full moon). Look at the start of the word: بالقلم is بـ + القلم, so read بِالقَلَمِ. With the lam, the alif of الـ drops in writing: لـ + الطالب = للطالب, read لِلطَّالِبِ. Watch out: the noun after a preposition is in jarr even when, in meaning, it is the one who receives the action. In سَلَّمَ الطَّالِبُ عَلَى المُدِيرِ the principal is the one greeted, yet المدير is in jarr, not nasb. The preposition directly governs its noun. In كَتَبَ الطَّالِبُ الدَّرْسَ بِالقَلَمِ the subject stays in raf, the object in nasb, and القلم is in jarr. An adjective can also be in jarr by agreement: بِالقَلَمِ الجَدِيدِ.",
+            "ar": "إلى جانب حروف الجر المنفصلة «في، ومِن، وإلى، وعلى، وعن»، هناك حروف جر من حرف واحد تُكتب متصلة بالاسم: الباء في «بالقلم»، واللام في «للطالب»، والكاف في «كالبدر». فانظر إلى أول الكلمة: «بالقلم» هي الباء + «القلم»، فنقرأ «بِالقَلَمِ». ومع اللام تُحذف ألف «الـ» في الكتابة: لـ + الطالب = «للطالب»، ونقرأ «لِلطَّالِبِ». وانتبه: الاسم بعد حرف الجر مجرور ولو كان في المعنى هو الذي وقع عليه الفعل؛ ففي «سَلَّمَ الطَّالِبُ عَلَى المُدِيرِ» المدير هو الذي سُلِّم عليه، ومع ذلك فهو مجرور لا منصوب. وحرف الجر يعمل مباشرة في الاسم الذي يجرّه؛ ففي «كَتَبَ الطَّالِبُ الدَّرْسَ بِالقَلَمِ» يبقى الفاعل مرفوعًا والمفعول به منصوبًا، و«القلم» مجرور. وقد يتبعه نعت مجرور بالمطابقة، مثل «بِالقَلَمِ الجَدِيدِ»."
           },
           "examples": []
         }
@@ -7316,11 +7316,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): ad64673c1a653f3dd8cb0b5995f2089d9ab18c717f82b7f02be7116e5686034d."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "repeatExercises": [
         {
@@ -7943,8 +7943,8 @@
               "ar": "توقُّع الكسرة المحذوفة"
             },
             "detail": {
-              "en": "Without tashkeel, the preposition itself tells you to read kasra on the next noun.",
-              "ar": "إذا غاب الشكل فحرف الجر نفسه يدلك على كسر آخر الاسم بعده."
+              "en": "In these examples the noun after the preposition takes kasra. Other nouns can take a different jarr sign, as in إلى أحمدَ.",
+              "ar": "في هذين المثالين علامة جر الاسم بعد الحرف هي الكسرة، وقد تختلف في أسماء أخرى، مثل «إلى أحمدَ»."
             },
             "examples": [
               "في البيت ← فِي البَيْتِ",
@@ -8014,12 +8014,12 @@
               },
               {
                 "label": {
-                  "en": "Only the next noun is affected",
-                  "ar": "يتأثر الاسم التالي فقط"
+                  "en": "The preposition governs its noun",
+                  "ar": "حرف الجر يعمل في الاسم المجرور"
                 },
                 "detail": {
-                  "en": "The preposition does not change the subject or object before it.",
-                  "ar": "حرف الجر لا يغيّر الفاعل ولا المفعول به قبله."
+                  "en": "It does not change the subject or object before it; an adjective can follow the noun in jarr.",
+                  "ar": "لا يغيّر الفاعل أو المفعول قبله، وقد يتبع الاسمَ نعتٌ مجرور."
                 },
                 "examples": [
                   "شَرِبَ الطِّفْلُ الحَلِيبَ فِي الصَّبَاحِ"
@@ -8109,7 +8109,7 @@
                   "ending": "َ",
                   "reason": {
                     "en": "This past-tense verb is built on fatha.",
-                    "ar": "لأن الفعل الماضي مبني على الفتح."
+                    "ar": "الفعل الماضي في هذا المثال مبني على الفتح."
                   }
                 },
                 {
@@ -9204,11 +9204,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): eb821f8ff2dd87805cfc9b7e3bb6873e25cbc524fadd885cdfbce4bd1d618feb."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "mindMap": {
         "center": {
@@ -9222,8 +9222,8 @@
               "ar": "الخطوة الأولى: صنِّف الكلمات"
             },
             "detail": {
-              "en": "Mark each word as a noun, verb, or particle. Past verbs and particles are mabni; nouns are the words whose endings you must work out.",
-              "ar": "حدِّد كل كلمة: اسم أو فعل أو حرف. الفعل الماضي والحرف مبنيان، والاسم هو الذي تبحث عن حركة آخره."
+              "en": "Mark each word as a noun, verb, or particle. Past verbs and particles are mabni; many nouns are inflected, while some are indeclinable.",
+              "ar": "حدِّد كل كلمة: اسم أو فعل أو حرف. الفعل الماضي والحرف مبنيان، وكثير من الأسماء معرب، وبعضها مبني."
             },
             "children": [
               {
@@ -9249,14 +9249,18 @@
               },
               {
                 "label": {
-                  "en": "Noun: mu'rab, its ending depends on its role",
-                  "ar": "الاسم معرب تتغير حركته بحسب موقعه"
+                  "en": "Nouns: many are inflected, some indeclinable",
+                  "ar": "الأسماء: منها المعرب ومنها المبني"
                 },
                 "examples": [
                   "الوَلَدُ",
                   "الوَلَدَ",
                   "الوَلَدِ"
-                ]
+                ],
+                "detail": {
+                  "en": "الولد changes its ending with its role; هذا is indeclinable and has a grammatical position.",
+                  "ar": "يتغير آخر «الولد» بحسب موقعه؛ أما «هذا» فمبني وله محل إعرابي."
+                }
               }
             ]
           },
@@ -9330,8 +9334,8 @@
               "ar": "بعد حرف الجر: جر"
             },
             "detail": {
-              "en": "Any noun right after في، من، إلى، على، عن، الباء، اللام، الكاف is majrur with kasra, whatever its meaning.",
-              "ar": "كل اسم يأتي بعد «في، من، إلى، على، عن، الباء، اللام، الكاف» مجرور بالكسرة مهما كان معناه."
+              "en": "The noun governed by a preposition is in jarr. In these examples its sign is kasra; some nouns instead take another sign, as in إلى أحمدَ.",
+              "ar": "الاسم الذي يجرّه حرف الجر مجرور. علامته في الأمثلة الكسرة، وقد تكون علامة أسماء أخرى غيرها، مثل الفتحة في «إلى أحمدَ»."
             },
             "examples": [
               "فِي السَّمَاءِ",
@@ -11739,8 +11743,8 @@
             "ar": "جمع التكسير"
           },
           "body": {
-            "en": "Some plurals change the shape of the singular instead of adding an ending: كِتاب → كُتُب، طالِب → طُلّاب، رَجُل → رِجال. This is the broken plural. It takes the short vowels like the singular: damma in raf, fatha in nasb, and kasra in jarr. Watch out: أبيات and أصوات end in alif-ta, but the ta belongs to the root (بيت، صوت), so they are broken plurals and take fatha in nasb: حفظتُ الأبياتَ.",
-            "ar": "من الجموع ما تتغير فيه صورة المفرد، ولا تُزاد عليه واو ونون أو ألف وتاء: «كِتاب ← كُتُب»، و«طالِب ← طُلّاب»، و«رَجُل ← رِجال». هذا جمع التكسير، ويُعرب بالحركات كالمفرد: يُرفع بالضمة، ويُنصب بالفتحة، ويُجر بالكسرة. وانتبه: «أبيات» و«أصوات» تنتهيان بألف وتاء، لكن التاء فيهما أصلية من «بيت» و«صوت»، فهما جمعا تكسير يُنصبان بالفتحة: «حفظتُ الأبياتَ»."
+            "en": "Some plurals change the shape of the singular instead of adding an ending: كِتاب → كُتُب، طالِب → طُلّاب، رَجُل → رِجال. This is the broken plural. Many take ordinary case vowels: damma in raf, fatha in nasb, and kasra in jarr. Some are diptotes: for example, مساجدَ takes fatha in jarr when it has neither ال nor an idafa complement. Watch out: أبيات and أصوات are broken plurals of بيت and صوت. Their ta is part of the root, not an added sound-plural suffix, and they take fatha in nasb: حفظتُ الأبياتَ.",
+            "ar": "من الجموع ما تتغير فيه صورة المفرد، ولا تُزاد عليه واو ونون أو ألف وتاء: «كِتاب ← كُتُب»، و«طالِب ← طُلّاب»، و«رَجُل ← رِجال». هذا جمع التكسير، ويُعرب كثير منه بالحركات الأصلية: الضمة رفعًا، والفتحة نصبًا، والكسرة جرًّا. وبعضه ممنوع من الصرف، مثل «مساجدَ»، فيُجر بالفتحة إذا لم يقترن بـ«الـ» ولم يُضف. وانتبه: «أبيات» و«أصوات» جمعا تكسير لمفرديهما «بيت» و«صوت»، والتاء فيهما أصلية وليست من لاحقة الجمع السالم. وهما يُنصبان بالفتحة: «حفظتُ الأبياتَ»."
           },
           "examples": [
             {
@@ -12011,8 +12015,8 @@
               },
               "isCorrect": true,
               "feedback": {
-                "en": "Correct. The ta of أبيات belongs to the root (بيت), so it is a broken plural, put in nasb with fatha.",
-                "ar": "صحيح؛ لأن التاء في «أبيات» أصلية من «بيت»، فهي جمع تكسير يُنصب بالفتحة."
+                "en": "Correct. أبيات is a broken plural of بيت; its ta belongs to the root, and it takes fatha in nasb.",
+                "ar": "صحيح؛ «أبيات» جمع تكسير لـ«بيت»، وتاؤه أصلية، ويُنصب بالفتحة."
               }
             },
             {
@@ -12474,8 +12478,8 @@
               },
               "isCorrect": true,
               "feedback": {
-                "en": "Correct. The ta of أصوات belongs to the root (صوت), so it is a broken plural, put in nasb with fatha.",
-                "ar": "صحيح؛ لأن التاء في «أصوات» أصلية من «صوت»، فهي جمع تكسير يُنصب بالفتحة."
+                "en": "Correct. أصوات is a broken plural of صوت; its ta belongs to the root, and it takes fatha in nasb.",
+                "ar": "صحيح؛ «أصوات» جمع تكسير لـ«صوت»، وتاؤه أصلية، ويُنصب بالفتحة."
               }
             },
             {
@@ -12756,11 +12760,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 2cdca453b740f59b110b8f87d20e8e252fbbbef0c4dae43db002ae02892a3ee1."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "mindMap": {
         "center": {
@@ -12774,8 +12778,8 @@
               "ar": "المفرد"
             },
             "detail": {
-              "en": "Denotes one; it takes the short vowels: damma in raf, fatha in nasb, kasra in jarr.",
-              "ar": "يدل على واحد أو واحدة، ويُعرب بالحركات: الضمة رفعًا، والفتحة نصبًا، والكسرة جرًّا."
+              "en": "Denotes one; the examples below take ordinary case vowels. Some singular nouns, such as أحمد, have a different jarr sign.",
+              "ar": "يدل على واحد أو واحدة، وتُعرب الأمثلة الآتية بالحركات الأصلية. وقد تختلف علامة جر بعض المفردات، مثل «أحمد»."
             },
             "examples": [
               "طالِبٌ",
@@ -12906,8 +12910,8 @@
               "ar": "جمع التكسير"
             },
             "detail": {
-              "en": "Denotes more than two; the singular’s shape changes, and it takes the short vowels like the singular.",
-              "ar": "يدل على أكثر من اثنين، وتتغير فيه صورة المفرد، ويُعرب بالحركات كالمفرد."
+              "en": "The singular's shape changes. Many take ordinary case vowels; diptotes such as مساجدَ can take fatha in jarr.",
+              "ar": "تتغير فيه صورة المفرد. ويُعرب كثير منه بالحركات الأصلية، وقد يُجر الممنوع من الصرف بالفتحة، مثل «مساجدَ»."
             },
             "examples": [
               "كِتابٌ ← كُتُبٌ",
@@ -12935,8 +12939,8 @@
               },
               {
                 "label": {
-                  "en": "Jarr: kasra",
-                  "ar": "الجر بالكسرة"
+                  "en": "Example: jarr with kasra",
+                  "ar": "مثال: الجر بالكسرة"
                 },
                 "examples": [
                   "مررتُ بالرِّجالِ"
@@ -12948,8 +12952,8 @@
                   "ar": "انتبه: التاء الأصلية"
                 },
                 "detail": {
-                  "en": "If the ta belongs to the root, the word is a broken plural and takes fatha in nasb.",
-                  "ar": "إذا كانت التاء أصلية فالكلمة جمع تكسير تُنصب بالفتحة."
+                  "en": "In أبيات the ta belongs to the root of بيت: أبيات is a broken plural and takes fatha in nasb.",
+                  "ar": "في «أبيات» التاء أصلية من «بيت»؛ و«أبيات» جمع تكسير يُنصب بالفتحة."
                 },
                 "examples": [
                   "بيت ← أبيات",
@@ -14242,8 +14246,8 @@
             "ar": "اسمان بمعنى واحد"
           },
           "body": {
-            "en": "In semantic idafa, the first noun (mudaf) takes neither ال nor tanwin, and the second (mudaf ilayh) is in jarr, as in كتاب الطالب. Some forms of verbal idafa follow different rules outside this lesson's scope.",
-            "ar": "في الإضافة لا يقبل الاسم الأول (المضاف) «الـ» التعريف ولا التنوين إلا في بعض المسائل (في الإضافة اللفظية)، والاسم الثاني (المضاف إليه) مجرور دائمًا."
+            "en": "Idafa joins two nouns: the first is the mudaf and the second is the mudaf ilayh. In كِتَابُ الطَّالِبِ (the student's book), كتاب is mudaf and الطالب is mudaf ilayh; the second noun tells us whose book it is. This is semantic idafa: the second noun gives the first a more specific meaning, making it definite if the second is definite and narrowing its meaning if the second is indefinite. The mudaf here takes neither ال nor tanwin, and the mudaf ilayh is in jarr. Some forms of verbal idafa follow different rules; they are outside this lesson's scope.",
+            "ar": "الإضافة تربط اسمين: الأول مضاف والثاني مضاف إليه. في «كِتَابُ الطَّالِبِ»، «كتاب» مضاف و«الطالب» مضاف إليه؛ وقد بيّن الاسم الثاني لمن الكتاب. هذه إضافة معنوية: يفيد المضاف من المضاف إليه تعريفًا إذا كان معرفة، أو تخصيصًا إذا كان نكرة. والمضاف هنا لا تدخل عليه «الـ» ولا يقبل التنوين، والمضاف إليه مجرور دائمًا. أمّا الإضافة اللفظية فلها أحكام تختلف في بعض المسائل، وهي خارج نطاق هذا الدرس."
           },
           "examples": []
         },
@@ -14333,8 +14337,8 @@
             "ar": "التعريف والإعراب"
           },
           "body": {
-            "en": "In semantic idafa, a definite complement makes the construct definite (كتابُ الطالبِ); an indefinite complement leaves it indefinite (كتابُ طالبٍ). The mudaf takes case from its role: قرأتُ كتابَ الطالبِ. A dual or sound masculine plural drops its nun in idafa: معلّما المدرسةِ، معلّمو المدرسةِ.",
-            "ar": "في الإضافة المعنوية يتعرّف المضاف بالمضاف إليه المعرفة «كتابُ الطالبِ»، ويبقى نكرة مع النكرة «كتابُ طالبٍ». ويُعرب بحسب موقعه: قرأتُ كتابَ الطالبِ. وتحذف نون المثنى وجمع المذكر السالم عند الإضافة: معلّما المدرسةِ، معلّمو المدرسةِ."
+            "en": "Compare كِتَابُ الطَّالِبِ (the book of a particular student) with كِتَابُ طَالِبٍ (a student's book, without identifying which student). In the first, the definite mudaf ilayh makes the mudaf definite. In the second, the indefinite mudaf ilayh narrows the meaning of كتاب but the phrase remains indefinite. The mudaf takes its case from its role: كِتَابُ الطَّالِبِ جَدِيدٌ, but قَرَأْتُ كِتَابَ الطَّالِبِ. The mudaf ilayh is in jarr in both. A dual or sound masculine plural drops its nun in idafa: معلّما المدرسةِ، معلّمو المدرسةِ.",
+            "ar": "قارن «كِتَابُ الطَّالِبِ»، أي كتاب طالب معيّن، و«كِتَابُ طَالِبٍ»، أي كتاب طالب غير معيّن. في المثال الأول المضاف إليه معرفة، فيتعرّف به المضاف. وفي الثاني المضاف إليه نكرة، فيخصّص معنى «كتاب» دون أن يجعله معرفة. ويُعرب المضاف بحسب موقعه: «كِتَابُ الطَّالِبِ جَدِيدٌ»، ولكن «قَرَأْتُ كِتَابَ الطَّالِبِ». والمضاف إليه مجرور في الحالتين. وتحذف نون المثنى وجمع المذكر السالم عند الإضافة: معلّما المدرسةِ، معلّمو المدرسةِ."
           },
           "examples": []
         }
@@ -14376,7 +14380,7 @@
               "id": "wrong-al",
               "label": {
                 "en": "In semantic idafa, the mudaf accepts ال",
-                "ar": "المضاف في الإضافة المعنوية (المحضة) يقبل «الـ»"
+                "ar": "المضاف في الإضافة المعنوية يقبل «الـ»"
               },
               "isCorrect": false,
               "feedback": {
@@ -15285,11 +15289,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): ef83b2d9e4899707deaf43cb0b483b473f932599003d447efeb1fec44307b571."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Expanded explanations and revised wording require qualified teacher review in Arabic and English before release. The previous 1.1.0 lesson remains approved in the release catalog."
       },
       "mindMap": {
         "center": {
@@ -15316,8 +15320,8 @@
               "ar": "الإضافة المعنوية"
             },
             "detail": {
-              "en": "The mudaf has neither the article nor tanwin in this construction.",
-              "ar": "المضاف في الإضافة المعنوية لا تدخله «الـ» ولا التنوين."
+              "en": "The second noun makes the mudaf definite or narrows its meaning; the mudaf takes neither ال nor tanwin.",
+              "ar": "يفيد المضاف تعريفًا أو تخصيصًا من المضاف إليه، ولا تدخله «الـ» ولا التنوين."
             },
             "examples": [
               "بابُ البيتِ"
@@ -18878,8 +18882,8 @@
             "ar": "صيغة ثابتة وأخرى متغيرة"
           },
           "body": {
-            "en": "The past tense (الماضي) is mabni: its ending never changes no matter its role. The present tense (المضارع) is normally mu'rab: it is in raf with damma unless a particle makes it nasb or jazm.",
-            "ar": "الفعل الماضي مبني: لا يتغير آخره بسبب تغيّر العامل. أما الفعل المضارع فمعرب في الأصل، ويكون مرفوعًا ما لم يسبقه ناصب أو جازم."
+            "en": "The past tense (الماضي) is mabni: a governing word does not change its ending, although its building sign can vary with attached pronouns, as in كتبَ, كتبْتُ, and كتبُوا. The present tense (المضارع) is normally mu'rab: it is in raf with damma unless a particle makes it nasb or jazm.",
+            "ar": "الفعل الماضي مبني: لا يتغير آخره بسبب تغيّر العامل، لكن علامة بنائه قد تختلف مع اتصال الضمائر، مثل «كتبَ» و«كتبْتُ» و«كتبُوا». أما الفعل المضارع فمعرب في الأصل، ويكون مرفوعًا ما لم يسبقه ناصب أو جازم."
           },
           "examples": []
         },
@@ -19963,11 +19967,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 30e5c6b6ddb286efc7ddb6c525c71ca670fd1ef9e0610537fb78bce55e047c91."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "mindMap": {
         "center": {
@@ -20061,8 +20065,8 @@
             "ar": "فعل بدون فاعل ظاهر بعده"
           },
           "body": {
-            "en": "When a present-tense verb has no noun directly after it, its subject is often a hidden pronoun (فاعل مستتر) understood as هو or هي, referring back to someone already mentioned.",
-            "ar": "إذا لم يتبع الفعل اسم ظاهر مباشرة، فقد يكون فاعله ضميرًا مستترًا تقديره هو أو هي، يعود على من سبق ذكره."
+            "en": "A verb's subject can be a hidden pronoun understood from the verb and context: in الولد يكتبُ, the subject of يكتبُ is an implied هو. Do not decide only from the next word: in كتبْتُ the attached تاء is the subject, and in كتبَ الدرسَ الطالبُ the explicit subject الطالبُ follows the object.",
+            "ar": "قد يكون فاعل الفعل ضميرًا مستترًا يُفهم من الفعل والسياق: في «الولد يكتبُ» فاعل «يكتبُ» ضمير مستتر تقديره «هو». ولا نحكم من الكلمة التالية وحدها: في «كتبْتُ» تاء الفاعل ضمير متصل، وفي «كتبَ الدرسَ الطالبُ» جاء الفاعل الظاهر «الطالبُ» بعد المفعول به."
           },
           "examples": []
         },
@@ -21128,11 +21132,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): e4c9d6d44de33a0792cbc3d7310b225f2ccaf520f0614d884cb39c0e060e880a."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "mindMap": {
         "center": {
@@ -27294,7 +27298,7 @@
             "ar": "أوزان الفعل الثلاثي المجرد الستة"
           },
           "body": {
-            "en": "A basic triliteral verb has no added root letters. Its past and present vowels occur in six common patterns: فَعَلَ يَفْعُلُ (نَصَرَ يَنْصُرُ, helped), فَعَلَ يَفْعِلُ (ضَرَبَ يَضْرِبُ, hit), فَعَلَ يَفْعَلُ (فَتَحَ يَفْتَحُ, opened), فَعِلَ يَفْعَلُ (فَرِحَ يَفْرَحُ, rejoiced), فَعِلَ يَفْعِلُ (حَسِبَ يَحْسِبُ, thought), and فَعُلَ يَفْعُلُ (كَرُمَ يَكْرُمُ, was generous). The pattern of a particular verb is learned from its usage or a dictionary; it cannot always be predicted from the consonants alone.",
+            "en": "A basic triliteral verb has three root consonants and no added letters in its basic form. Its past and present vowels occur in six common patterns: فَعَلَ يَفْعُلُ (نَصَرَ يَنْصُرُ, helped), فَعَلَ يَفْعِلُ (ضَرَبَ يَضْرِبُ, hit), فَعَلَ يَفْعَلُ (فَتَحَ يَفْتَحُ, opened), فَعِلَ يَفْعَلُ (فَرِحَ يَفْرَحُ, rejoiced), فَعِلَ يَفْعِلُ (حَسِبَ يَحْسِبُ, thought), and فَعُلَ يَفْعُلُ (كَرُمَ يَكْرُمُ, was generous). The pattern of a particular verb is learned from its usage or a dictionary; it cannot always be predicted from the consonants alone.",
             "ar": "الفعل الثلاثي المجرد ما كانت أصوله ثلاثة أحرف من غير زيادة. وتأتي حركات ماضيه ومضارعه في ستة أوزان شائعة: «فَعَلَ يَفْعُلُ» مثل «نَصَرَ يَنْصُرُ»، و«فَعَلَ يَفْعِلُ» مثل «ضَرَبَ يَضْرِبُ»، و«فَعَلَ يَفْعَلُ» مثل «فَتَحَ يَفْتَحُ»، و«فَعِلَ يَفْعَلُ» مثل «فَرِحَ يَفْرَحُ»، و«فَعِلَ يَفْعِلُ» مثل «حَسِبَ يَحْسِبُ»، و«فَعُلَ يَفْعُلُ» مثل «كَرُمَ يَكْرُمُ». ويُعرف وزن الفعل من استعماله أو من المعجم؛ فلا يمكن دائمًا استنتاجه من حروفه وحدها."
           },
           "examples": []
@@ -27605,8 +27609,8 @@
               },
               "isCorrect": true,
               "feedback": {
-                "en": "Correct. This is the derived (Form IV) verb from خرج, meaning \"took/brought out,\" built on fatha like any past verb.",
-                "ar": "صحيح. هذا فعل مزيد من «خرج» على وزن أفعل، ومعناه «جعله يخرج»، وهو مبني على الفتح كأي فعل ماضٍ."
+                "en": "Correct. This is the derived (Form IV) verb from خرج, meaning \"took/brought out,\" built on fatha in this form.",
+                "ar": "صحيح. هذا فعل مزيد من «خرج» على وزن أفعل، ومعناه «جعله يخرج»، وهو مبني على الفتح في هذه الصيغة."
               }
             },
             {
@@ -28067,8 +28071,8 @@
               },
               "isCorrect": true,
               "feedback": {
-                "en": "Correct. This is the derived (Form II) verb from قرُبَ, meaning \"brought near,\" built on fatha like any past verb.",
-                "ar": "صحيح. هذا فعل مزيد من «قرُبَ» على وزن فعّل، ومعناه «جعله يقترب»، وهو مبني على الفتح كأي فعل ماضٍ."
+                "en": "Correct. This is the derived (Form II) verb from قرُبَ, meaning \"brought near,\" built on fatha in this form.",
+                "ar": "صحيح. هذا فعل مزيد من «قرُبَ» على وزن فعّل، ومعناه «جعله يقترب»، وهو مبني على الفتح في هذه الصيغة."
               }
             },
             {
@@ -28348,11 +28352,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): bee0fc66b00b80d6059e6cbd89bcc03364163efb2f8ce4ea2ba225a14e446f26."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "mindMap": {
         "center": {
@@ -28366,7 +28370,7 @@
               "ar": "الجذر والمجرد"
             },
             "detail": {
-              "en": "A basic triliteral verb has three root consonants and no added root letter.",
+              "en": "A basic triliteral verb has three root consonants and no added letters in its basic form.",
               "ar": "الثلاثي المجرد أصوله ثلاثة أحرف ولا زيادة فيها."
             },
             "examples": [
@@ -29706,7 +29710,7 @@
                   "grammarState": "indeclinable",
                   "grammaticalSign": {
                     "en": "Built on fatha, like any past-tense verb",
-                    "ar": "مبني على الفتح كأي فعل ماضٍ"
+                    "ar": "مبني على الفتح في هذه الصيغة"
                   },
                   "ending": "َ",
                   "reason": {
@@ -30714,11 +30718,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): e4b643c70ddc88321e5e7720d84cecfdae1c1f47a41a5287b93e0937bea4904d."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "mindMap": {
         "center": {
@@ -35393,8 +35397,8 @@
             "ar": "كيف كانت هيئة صاحب الحدث؟"
           },
           "body": {
-            "en": "الحال is an indefinite noun in nasb answering the question \"how?\" about the doer during the action. Unlike a نعت, which describes a noun directly, الحال describes the situation while the action happens.",
-            "ar": "الحال اسم نكرة منصوب يبيّن هيئة صاحبه وقت وقوع الفعل، ويجيب عن سؤال «كيف كانت هيئته؟». أما النعت فيصف منعوته ويوضّحه أو يخصّصه."
+            "en": "الحال is often an indefinite noun in nasb that describes the state of the person or thing it refers to during an event. In رأيتُ الطفلَ ضاحكًا, ضاحكًا describes الطفلَ, the object. Unlike a نعت, الحال describes a state at the time of the event.",
+            "ar": "الحال اسم نكرة منصوب غالبًا يبيّن هيئة صاحبه وقت وقوع الفعل. في «رأيتُ الطفلَ ضاحكًا» تصف «ضاحكًا» هيئة «الطفلَ»، وهو مفعول به وصاحب الحال. أما النعت فيصف منعوته ويوضّحه أو يخصّصه."
           },
           "examples": []
         },
@@ -36415,11 +36419,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): f592e45af879f6b51596680b2723a996026fd93c71900146920e3e4eff19ed5f."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "mindMap": {
         "center": {
@@ -50267,11 +50271,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): a494e5e6993118d418dfdb2f2fdd291727c2595c6c6c37f393153e9be3252cdc."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "mindMap": {
         "center": {
@@ -50285,8 +50289,8 @@
               "ar": "الجملة الأولى"
             },
             "detail": {
-              "en": "The noun after بدأت is its object; its adjectives agree with it.",
-              "ar": "الاسم بعد بدأت مفعول به ونعوته تتبعه."
+              "en": "المدارسُ is the subject, العامَ is the object, and الدراسيَّ and الجديدَ are adjectives of العام.",
+              "ar": "«المدارسُ» فاعل، و«العامَ» مفعول به، و«الدراسيَّ» و«الجديدَ» نعتان للعام."
             },
             "examples": [
               "بَدَأَتِ المَدَارِسُ العَامَ الدِّرَاسِيَّ الجَدِيدَ"
@@ -52700,7 +52704,7 @@
                   "grammarState": "indeclinable",
                   "grammaticalSign": {
                     "en": "Built on fatha, like any past-tense verb",
-                    "ar": "مبني على الفتح كأي فعل ماضٍ"
+                    "ar": "مبني على الفتح في هذه الصيغة"
                   },
                   "ending": "َ",
                   "reason": {
@@ -52738,7 +52742,7 @@
                   "grammarState": "indeclinable",
                   "grammaticalSign": {
                     "en": "Built on fatha, like any past-tense verb",
-                    "ar": "مبني على الفتح كأي فعل ماضٍ"
+                    "ar": "مبني على الفتح في هذه الصيغة"
                   },
                   "ending": "َ",
                   "reason": {
@@ -53734,11 +53738,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): d9e181209f5cfcb37d5084c7fcf8190c288c3368463419ba9f8cbaa8adf24ac8."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "mindMap": {
         "center": {
@@ -57540,7 +57544,7 @@
           },
           "body": {
             "ar": "الأصل في الوصل نطق الإعراب، أما الوقف فيغيّر الصوت لا الوظيفة. نقف على «كتابٌ» و«كتابٍ» بالسكون: «كتابْ»، وعلى «كتابًا» بألف العوض: «كتابا». أما التاء المربوطة في «مدرسةٌ» أو «مدرسةً» فتنطق هاء ساكنة عند الوقف: «مدرسهْ»، ولا تضاف ألف العوض في «مدرسةً». الألفاظ المكتوبة تمثيلات للنطق لا بدائل للإملاء القياسي.",
-            "en": "In connected reading the case ending is pronounced; pausing changes sound, not grammatical role. Pause on «كتابٌ» and «كتابٍ» with sukun: «كتابْ», and on «كتابًا» with a compensatory alif: «كتابا». A tāʾ marbūṭa in «مدرسةٌ» or «مدرسةً» is pronounced as a silent hāʾ at pause: «مدرسهْ»; no compensatory alif is added to «مدرسةً». These spellings represent pronunciation, not replacement of standard orthography."
+            "en": "In connected reading the case ending is pronounced; pausing changes sound, not grammatical role. Pause on «كتابٌ» and «كتابٍ» with sukun: «كتابْ», and on «كتابًا» with a compensatory alif: «كتابا». A tāʾ marbūṭa in «مدرسةٌ» or «مدرسةً» is pronounced as hāʾ /h/ with no following vowel at pause: «مدرسهْ»; no compensatory alif is added to «مدرسةً». These spellings represent pronunciation, not replacement of standard orthography."
           },
           "examples": []
         }
@@ -57627,7 +57631,7 @@
             {
               "id": "raf-silent",
               "label": {
-                "en": "Raf, but silent (as in waqf)",
+                "en": "Raf, with the final vowel omitted at pause",
                 "ar": "الرفع، لكن الباء ساكنة"
               },
               "isCorrect": false,
@@ -57793,7 +57797,7 @@
               "isCorrect": true,
               "feedback": {
                 "ar": "صحيح؛ التاء المربوطة تنطق هاء ساكنة عند الوقف، ولا تلحقها ألف العوض هنا.",
-                "en": "Correct. Tāʾ marbūṭa is pronounced as silent hāʾ at pause, without compensatory alif here."
+                "en": "Correct. Tāʾ marbūṭa is pronounced as hāʾ /h/ with no following vowel at pause, without compensatory alif here."
               }
             },
             {
@@ -57805,7 +57809,7 @@
               "isCorrect": false,
               "feedback": {
                 "ar": "ليس كذلك؛ التاء المربوطة تنطق هاء ساكنة عند الوقف، ولا تلحقها ألف العوض هنا.",
-                "en": "Not quite. Tāʾ marbūṭa is pronounced as silent hāʾ at pause, without compensatory alif here."
+                "en": "Not quite. Tāʾ marbūṭa is pronounced as hāʾ /h/ with no following vowel at pause, without compensatory alif here."
               }
             },
             {
@@ -57817,7 +57821,7 @@
               "isCorrect": false,
               "feedback": {
                 "ar": "ليس كذلك؛ التاء المربوطة تنطق هاء ساكنة عند الوقف، ولا تلحقها ألف العوض هنا.",
-                "en": "Not quite. Tāʾ marbūṭa is pronounced as silent hāʾ at pause, without compensatory alif here."
+                "en": "Not quite. Tāʾ marbūṭa is pronounced as hāʾ /h/ with no following vowel at pause, without compensatory alif here."
               }
             }
           ]
@@ -57846,7 +57850,7 @@
               "id": "option-2",
               "label": {
                 "ar": "مجزوم لأنه سكن",
-                "en": "Jussive because it is silent"
+                "en": "Jussive because the final vowel is omitted"
               },
               "isCorrect": false,
               "feedback": {
@@ -57885,7 +57889,7 @@
               "isCorrect": true,
               "feedback": {
                 "ar": "صحيح؛ عند الوقف يسقط تنوين الكسر ويسكن الآخر في كتابٍ.",
-                "en": "Correct. At pause the kasra nunation drops and the final consonant is silent in كتابٍ."
+                "en": "Correct. At pause the kasra nunation drops and the final consonant is pronounced without a following vowel in كتابٍ."
               }
             },
             {
@@ -57897,7 +57901,7 @@
               "isCorrect": false,
               "feedback": {
                 "ar": "ليس كذلك؛ عند الوقف يسقط تنوين الكسر ويسكن الآخر في كتابٍ.",
-                "en": "Not quite. At pause the kasra nunation drops and the final consonant is silent in كتابٍ."
+                "en": "Not quite. At pause the kasra nunation drops and the final consonant is pronounced without a following vowel in كتابٍ."
               }
             },
             {
@@ -57909,7 +57913,7 @@
               "isCorrect": false,
               "feedback": {
                 "ar": "ليس كذلك؛ عند الوقف يسقط تنوين الكسر ويسكن الآخر في كتابٍ.",
-                "en": "Not quite. At pause the kasra nunation drops and the final consonant is silent in كتابٍ."
+                "en": "Not quite. At pause the kasra nunation drops and the final consonant is pronounced without a following vowel in كتابٍ."
               }
             }
           ]
@@ -58089,7 +58093,7 @@
             {
               "id": "raf-silent",
               "label": {
-                "en": "Raf, but silent (as in waqf)",
+                "en": "Raf, with the final vowel omitted at pause",
                 "ar": "الرفع، لكن العين ساكنة (كما في الوقف)"
               },
               "isCorrect": false,
@@ -58250,12 +58254,12 @@
               "id": "option-1",
               "label": {
                 "ar": "بهاء ساكنة",
-                "en": "With a silent hāʾ"
+                "en": "With hāʾ /h/ with no following vowel"
               },
               "isCorrect": true,
               "feedback": {
                 "ar": "صحيح؛ التاء المربوطة تنطق هاء ساكنة عند الوقف.",
-                "en": "Correct. At pause tāʾ marbūṭa is pronounced as silent hāʾ."
+                "en": "Correct. At pause tāʾ marbūṭa is pronounced as hāʾ /h/ with no following vowel."
               }
             },
             {
@@ -58267,7 +58271,7 @@
               "isCorrect": false,
               "feedback": {
                 "ar": "ليس كذلك؛ التاء المربوطة تنطق هاء ساكنة عند الوقف.",
-                "en": "Not quite. At pause tāʾ marbūṭa is pronounced as silent hāʾ."
+                "en": "Not quite. At pause tāʾ marbūṭa is pronounced as hāʾ /h/ with no following vowel."
               }
             },
             {
@@ -58279,7 +58283,7 @@
               "isCorrect": false,
               "feedback": {
                 "ar": "ليس كذلك؛ التاء المربوطة تنطق هاء ساكنة عند الوقف.",
-                "en": "Not quite. At pause tāʾ marbūṭa is pronounced as silent hāʾ."
+                "en": "Not quite. At pause tāʾ marbūṭa is pronounced as hāʾ /h/ with no following vowel."
               }
             }
           ]
@@ -58342,12 +58346,12 @@
               "id": "option-1",
               "label": {
                 "ar": "يسقط التنوين ويسكن الآخر",
-                "en": "Nunation drops and the final consonant becomes silent"
+                "en": "Nunation drops and the final consonant is pronounced without a following vowel"
               },
               "isCorrect": true,
               "feedback": {
                 "ar": "صحيح؛ في هذا المثال يسقط تنوين الضم ويسكن آخر واسع عند الوقف.",
-                "en": "Correct. In this example damma nunation drops and the end of واسع becomes silent at pause."
+                "en": "Correct. In this example damma nunation drops and the final consonant of واسع is pronounced without a following vowel at pause."
               }
             },
             {
@@ -58359,7 +58363,7 @@
               "isCorrect": false,
               "feedback": {
                 "ar": "ليس كذلك؛ في هذا المثال يسقط تنوين الضم ويسكن آخر واسع عند الوقف.",
-                "en": "Not quite. In this example damma nunation drops and the end of واسع becomes silent at pause."
+                "en": "Not quite. In this example damma nunation drops and the final consonant of واسع is pronounced without a following vowel at pause."
               }
             },
             {
@@ -58371,7 +58375,7 @@
               "isCorrect": false,
               "feedback": {
                 "ar": "ليس كذلك؛ في هذا المثال يسقط تنوين الضم ويسكن آخر واسع عند الوقف.",
-                "en": "Not quite. In this example damma nunation drops and the end of واسع becomes silent at pause."
+                "en": "Not quite. In this example damma nunation drops and the final consonant of واسع is pronounced without a following vowel at pause."
               }
             }
           ]
@@ -58489,11 +58493,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 14916b9f7b057617eb2a624e87bbd005c3f6fcc5975243e4909713788b92aadc."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "mindMap": {
         "center": {
@@ -58521,7 +58525,7 @@
             },
             "detail": {
               "ar": "يسقط تنوين الضم أو الكسر، ويسكن الآخر في المثال.",
-              "en": "Damma or kasra nunation drops, and the final consonant is silent in these examples."
+              "en": "Damma or kasra nunation drops, and the final consonant is pronounced without a following vowel in these examples."
             },
             "examples": [
               "كِتَابٌ ← كِتَابْ",
@@ -58548,7 +58552,7 @@
             },
             "detail": {
               "ar": "تنطق هاء ساكنة عند الوقف؛ لا ألف عوض في مدرسةً.",
-              "en": "It is pronounced as silent hāʾ at pause; no compensatory alif is added to مدرسةً."
+              "en": "It is pronounced as hāʾ /h/ with no following vowel at pause; no compensatory alif is added to مدرسةً."
             },
             "examples": [
               "مَدْرَسَةً ← مَدْرَسَهْ"
@@ -61340,7 +61344,7 @@
                   "grammarState": "indeclinable",
                   "grammaticalSign": {
                     "en": "Built on fatha, like any past-tense verb",
-                    "ar": "مبني على الفتح كأي فعل ماضٍ"
+                    "ar": "مبني على الفتح في هذه الصيغة"
                   },
                   "ending": "َّ",
                   "reason": {
@@ -62400,11 +62404,11 @@
         }
       ],
       "review": {
-        "status": "approved",
-        "contentVersion": "1.1.0",
-        "reviewer": "Sherif",
-        "reviewedAt": "2026-11-26",
-        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-11-26. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 7a5e88e117c4958588067b641c6f3debecafd4b6ac6472b23d507da10e48a07c."
+        "status": "pendingReview",
+        "contentVersion": "1.1.1",
+        "reviewer": null,
+        "reviewedAt": null,
+        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
       },
       "mindMap": {
         "center": {
@@ -71632,8 +71636,8 @@
             "ar": "اسم له حكم خاص"
           },
           "body": {
-            "en": "A diptote is not an unchanging word. Its ending still changes with its role, but it does not take tanwin and has a special sign in jarr. An ordinary noun such as كِتَابٌ takes tanwin and usually kasra after a preposition: بِكِتَابٍ. Compare أحمدُ (subject/raf), رأيتُ أحمدَ (object/nasb), and مررتُ بأحمدَ (jarr after باء). In the last example, أحمد is still in jarr; fatha is its special jarr sign, not nasb. A diptote normally takes kasra in jarr if it has ال or is mudaf. Not every proper name or broken plural is a diptote.",
-            "ar": "الممنوع من الصرف ليس اسمًا لا يتغير آخره؛ بل يتغير آخره بحسب موقعه، ولا يقبل التنوين، وله علامة خاصة في الجر. فالاسم المصروف مثل «كِتَابٌ» يقبل التنوين، ويُجر غالبًا بالكسرة بعد حرف الجر: «بِكِتَابٍ». قارن: «أَحْمَدُ» فاعل مرفوع، و«رَأَيْتُ أَحْمَدَ» مفعول به منصوب، و«مَرَرْتُ بِأَحْمَدَ» اسم مجرور بالباء. في المثال الأخير «أحمد» مجرور فعلًا؛ والفتحة علامة الجر هنا وليست نصبًا. ويُجر الممنوع من الصرف بالكسرة إذا اقترن بـ«الـ» أو وقع مضافًا. وليس كل علم أو جمع تكسير ممنوعًا من الصرف."
+            "en": "A diptote is not an unchanging word. Its ending still changes with its role, but it does not take tanwin and has a special sign in jarr. An ordinary noun such as كِتَابٌ takes tanwin and usually kasra after a preposition: بِكِتَابٍ. Compare جاءَ أحمدُ (أحمد is the subject in raf), رأيتُ أحمدَ (object/nasb), and مررتُ بأحمدَ (jarr after باء). In the last example, أحمد is still in jarr; fatha is its special jarr sign, not nasb. A diptote normally takes kasra in jarr if it has ال or is mudaf. Not every proper name or broken plural is a diptote.",
+            "ar": "الممنوع من الصرف ليس اسمًا لا يتغير آخره؛ بل يتغير آخره بحسب موقعه، ولا يقبل التنوين، وله علامة خاصة في الجر. فالاسم المصروف مثل «كِتَابٌ» يقبل التنوين، ويُجر غالبًا بالكسرة بعد حرف الجر: «بِكِتَابٍ». قارن: «جَاءَ أَحْمَدُ»، وفيها «أحمدُ» فاعل مرفوع، و«رَأَيْتُ أَحْمَدَ» مفعول به منصوب، و«مَرَرْتُ بِأَحْمَدَ» اسم مجرور بالباء. في المثال الأخير «أحمد» مجرور فعلًا؛ والفتحة علامة الجر هنا وليست نصبًا. ويُجر الممنوع من الصرف بالكسرة إذا اقترن بـ«الـ» أو وقع مضافًا. وليس كل علم أو جمع تكسير ممنوعًا من الصرف."
           },
           "examples": [
             {
@@ -71788,8 +71792,8 @@
             "ar": "تعرّف إلى الأمثلة ولا تتعجّل الحكم"
           },
           "body": {
-            "en": "مساجد is an example of a broken plural on a common صيغة منتهى الجموع pattern, and أحمد is a familiar proper name with two causes of منع الصرف. Other words need their own grammatical analysis; do not decide from “it is a name” or “it is a broken plural” alone. The Ājurrūmiyya states that fatha marks jarr for the noun that does not decline fully. The rule about ال and idafa is a qualification explained in later grammatical commentaries.",
-            "ar": "«مساجد» مثال على صيغة منتهى الجموع، و«أحمد» علم اجتمع فيه سببان لمنع الصرف. وتحتاج الكلمات الأخرى إلى نظر في صيغتها وسبب الحكم؛ فلا يكفي أن نقول: هذا علم، أو هذا جمع تكسير. ونصّت الآجرومية على أن الفتحة تكون علامة للخفض في الاسم الذي لا ينصرف، وتُذكر أحوال اقترانه بـ«الـ» والإضافة في الشروح."
+            "en": "Compare مَسْجِد (mosque) with مَسَاجِد (mosques): the plural has an alif followed by two letters and belongs to a pattern called صيغة منتهى الجموع. أحمد is a proper name (عَلَم) on a verb-like pattern; these two features together explain its منع الصرف. Other words need their own grammatical analysis; do not decide from “it is a name” or “it is a broken plural” alone. The Ājurrūmiyya states that fatha marks jarr for the noun that does not decline fully. The rule about ال and idafa is a qualification explained in later grammatical commentaries.",
+            "ar": "قارن المفرد «مَسْجِد» بجمعه «مَسَاجِد»: في الجمع ألف بعدها حرفان، وهو مثال لصيغة تسمّى «صيغة منتهى الجموع». أما «أحمد» فهو اسم عَلَم جاء على وزن يشبه وزن الفعل؛ والعَلَمية ووزن الفعل هما السببان اللذان اجتمعا فيه لمنع الصرف. وتحتاج الكلمات الأخرى إلى نظر في صيغتها وسبب الحكم؛ فلا يكفي أن نقول: هذا علم، أو هذا جمع تكسير. ونصّت الآجرومية على أن الفتحة تكون علامة للخفض في الاسم الذي لا ينصرف، وتُذكر أحوال اقترانه بـ«الـ» والإضافة في الشروح."
           },
           "examples": [
             {
@@ -72141,8 +72145,8 @@
           "id": "lesson-59-ending-07",
           "type": "chooseEnding",
           "prompt": {
-            "en": "Choose the ending for أحمد in: تحدثت مع أحمد…",
-            "ar": "اختر علامة آخر «أحمد» في «تحدثت مع أحمد…»"
+            "en": "Choose the ending for أحمد in: تحدثت إلى أحمد…",
+            "ar": "اختر علامة آخر «أحمد» في «تحدثت إلى أحمد…»"
           },
           "options": [
             {
@@ -72153,8 +72157,8 @@
               },
               "isCorrect": true,
               "feedback": {
-                "en": "Correct. مع is a preposition; أحمد is a diptote, so it takes fatha in jarr here.",
-                "ar": "صحيح. «مع» حرف جر، و«أحمد» ممنوع من الصرف فجُر بالفتحة."
+                "en": "Correct. إلى governs أحمد in jarr; the diptote takes fatha here.",
+                "ar": "صحيح. «إلى» تجر «أحمد»، وهو ممنوع من الصرف فجُر بالفتحة."
               }
             },
             {
@@ -72177,8 +72181,8 @@
               },
               "isCorrect": false,
               "feedback": {
-                "en": "A noun governed by مع is in jarr, not raf.",
-                "ar": "الاسم بعد «مع» مجرور، وليس مرفوعًا."
+                "en": "A noun governed by إلى is in jarr, not raf.",
+                "ar": "الاسم بعد «إلى» مجرور، وليس مرفوعًا."
               }
             }
           ]
@@ -72890,10 +72894,10 @@
       ],
       "review": {
         "status": "pendingReview",
-        "contentVersion": "0.1.0",
+        "contentVersion": "0.1.1",
         "reviewer": null,
         "reviewedAt": null,
-        "notes": "Unreviewed author draft. Requires qualified Arabic grammar teacher review in Arabic and English before release."
+        "notes": "Clarity revisions await qualified teacher review; this draft is not approved for release."
       },
       "mindMap": {
         "center": {
@@ -72960,8 +72964,8 @@
               "ar": "أمثلة مشهورة"
             },
             "detail": {
-              "en": "مساجد follows a common صيغة منتهى الجموع pattern; أحمد is a familiar diptote name.",
-              "ar": "«مساجد» من صيغة منتهى الجموع، و«أحمد» علم ممنوع من الصرف."
+              "en": "مَسْجِد ← مَسَاجِد: a plural with an alif followed by two letters. أحمد is a proper name on a verb-like pattern.",
+              "ar": "«مَسْجِد ← مَسَاجِد»: جمع فيه ألف بعدها حرفان. و«أحمد» عَلَم على وزن يشبه الفعل."
             },
             "examples": [
               "إِلَى مَسَاجِدَ",

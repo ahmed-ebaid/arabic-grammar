@@ -1,3 +1,4 @@
+import '../../core/content/content_repository.dart';
 import '../../core/models/content_models.dart';
 
 class AlfiyyaReading {
@@ -668,7 +669,9 @@ const alfiyyaReadings = <String, List<AlfiyyaReading>>{
       ),
       details: LocalizedText(
         ar: 'لا نعمّم إبدال تنوين الفتح ألفًا على التاء المربوطة: نقف على «مدرسةً» بهاء ساكنة، لا بألف.',
-        en: 'The alif replacement does not apply to ta marbuta: مدرسةً is paused on with a silent ha, not alif.',
+        en: previewUnreviewedContent
+            ? 'The alif replacement does not apply to ta marbuta: at a pause, pronounce مدرسةً with /h/ and no following vowel, not alif.'
+            : 'The alif replacement does not apply to ta marbuta: مدرسةً is paused on with a silent ha, not alif.',
       ),
     ),
   ],

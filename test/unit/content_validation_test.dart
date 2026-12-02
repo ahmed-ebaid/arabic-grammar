@@ -66,9 +66,35 @@ void main() {
               ),
         ),
       );
+      const pendingLessons = {
+        'lesson_01',
+        'lesson_02',
+        'lesson_03',
+        'lesson_04',
+        'lesson_05',
+        'lesson_06',
+        'lesson_07',
+        'lesson_10',
+        'lesson_12',
+        'lesson_16',
+        'lesson_17',
+        'lesson_23',
+        'lesson_25',
+        'lesson_30',
+        'lesson_41',
+        'lesson_44',
+        'lesson_48',
+        'lesson_51',
+      };
       for (final lesson in catalog.lessons.take(58)) {
-        expect(lesson.review.status, ReviewStatus.approved);
-        expect(lesson.review.reviewer, 'Sherif');
+        if (pendingLessons.contains(lesson.id)) {
+          expect(lesson.review.status, ReviewStatus.pendingReview);
+          expect(lesson.review.reviewer, isNull);
+          expect(lesson.review.reviewedAt, isNull);
+        } else {
+          expect(lesson.review.status, ReviewStatus.approved);
+          expect(lesson.review.reviewer, 'Sherif');
+        }
         expect(
           lesson.repeatExercises,
           hasLength(lesson.exercises.length),
@@ -396,8 +422,8 @@ void main() {
       ),
     );
     final lessons = ContentDecoder.decode(
-      _sampleSource(),
-    ).lessons.where((lesson) => lesson.review.status == ReviewStatus.approved);
+      File('assets/content/catalog.json').readAsStringSync(),
+    ).lessons;
     final ids = glossary.terms.map((term) => term.id).toSet();
     expect(ids, hasLength(glossary.terms.length));
     expect(

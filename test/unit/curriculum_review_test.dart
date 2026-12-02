@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:arabic_grammar/core/content/content_decoder.dart';
+import 'package:arabic_grammar/core/content/content_repository.dart';
 import 'package:arabic_grammar/core/models/content_models.dart';
 import 'package:arabic_grammar/features/lessons/alfiyya_glossary.dart';
 import 'package:arabic_grammar/features/lessons/alfiyya_readings.dart';
@@ -11,6 +12,91 @@ void main() {
     File('content/drafts/lesson_01.json').readAsStringSync(),
   );
   Lesson lesson(int number) => catalog.lessons[number - 1];
+
+  test('diptote lesson explains the sign and correct governing word', () {
+    final diptote = lesson(59);
+    final introduction = diptote.sections.singleWhere(
+      (section) => section.id == 'what-diptote-means',
+    );
+    expect(introduction.body.ar, contains('جَاءَ أَحْمَدُ'));
+    final forms = diptote.sections.singleWhere(
+      (section) => section.id == 'recognize-common-forms',
+    );
+    expect(forms.body.ar, contains('العَلَمية ووزن الفعل'));
+    expect(forms.body.en, contains('alif followed by two letters'));
+    final question = diptote.exercises.singleWhere(
+      (exercise) => exercise.id == 'lesson-59-ending-07',
+    );
+    expect(question.prompt.ar, contains('إلى أحمد'));
+    expect(
+      question.options.singleWhere((option) => option.isCorrect).label.ar,
+      'أَحْمَدَ',
+    );
+    expect(
+      question.options.singleWhere((option) => option.isCorrect).feedback.ar,
+      contains('«إلى»'),
+    );
+    final brokenPlural = lesson(
+      10,
+    ).sections.singleWhere((section) => section.id == 'broken-plural');
+    expect(brokenPlural.body.ar, contains('ممنوع من الصرف'));
+    expect(brokenPlural.body.en, contains('fatha in jarr'));
+  });
+
+  test('clarifications distinguish case, subject and building signs', () {
+    final signs = lesson(
+      1,
+    ).sections.singleWhere((section) => section.id == 'states-and-signs');
+    expect(signs.body.ar, contains('مقدَّرة'));
+    final past = lesson(
+      4,
+    ).sections.singleWhere((section) => section.id == 'verbal-or-nominal');
+    expect(past.body.ar, contains('كتبْتُ'));
+    expect(past.body.en, contains('building sign can differ'));
+    final implied = lesson(
+      17,
+    ).sections.singleWhere((section) => section.id == 'implied-doer');
+    expect(implied.body.ar, contains('كتبَ الدرسَ الطالبُ'));
+    expect(implied.body.ar, contains('ضمير متصل'));
+    final hal = lesson(
+      30,
+    ).sections.singleWhere((section) => section.id == 'hal-intro');
+    expect(hal.body.ar, contains('مفعول به وصاحب الحال'));
+    expect(hal.body.en, contains('the object'));
+    final firstClause = lesson(41).mindMap!.branches.singleWhere(
+      (branch) => branch.label.en == 'First clause',
+    );
+    expect(firstClause.detail!.ar, contains('«المدارسُ» فاعل'));
+    expect(firstClause.detail!.ar, contains('«العامَ» مفعول به'));
+  });
+
+  test('pause feedback pronounces the consonant without a following vowel', () {
+    final pause = lesson(48);
+    for (final bank in [pause.exercises, pause.repeatExercises]) {
+      final relevant = bank.where(
+        (exercise) =>
+            exercise.id.endsWith('expanded-06') ||
+            exercise.id.endsWith('expanded-08'),
+      );
+      expect(relevant, hasLength(2));
+      for (final exercise in relevant) {
+        for (final option in exercise.options) {
+          expect(
+            option.feedback.en,
+            matches(RegExp(r'(without a|with no) following vowel')),
+          );
+          expect(option.feedback.en, isNot(contains('silent')));
+        }
+      }
+    }
+    final reading = alfiyyaReadings['lesson_50']!.singleWhere(
+      (item) => item.lessonId == 'lesson_48',
+    );
+    expect(
+      reading.details!.en,
+      contains(previewUnreviewedContent ? 'no following vowel' : 'silent ha'),
+    );
+  });
 
   test('Alfiyya glossary entries refer to the displayed verses', () {
     final readings = alfiyyaReadings.values.expand((items) => items);
@@ -545,10 +631,36 @@ void main() {
     }
   });
 
-  test('all lessons have mind maps and complete reviewed exercise banks', () {
+  test('lessons have mind maps and complete exercise banks', () {
+    const pendingOrders = {
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      12,
+      16,
+      17,
+      23,
+      25,
+      30,
+      41,
+      44,
+      48,
+      51,
+    };
     for (var order = 1; order <= 58; order++) {
       final item = lesson(order);
-      expect(item.review.status, ReviewStatus.approved, reason: item.id);
+      expect(
+        item.review.status,
+        pendingOrders.contains(order)
+            ? ReviewStatus.pendingReview
+            : ReviewStatus.approved,
+        reason: item.id,
+      );
       expect(item.mindMap, isNotNull, reason: item.id);
       expect(
         item.mindMap!.branches.length,
@@ -591,10 +703,13 @@ void main() {
     expect(trap.options.singleWhere((o) => o.isCorrect).label.ar, 'الأبياتَ');
   });
 
-  test('level 2 reviewed lessons have interactive practice', () {
+  test('level 2 lessons have interactive practice', () {
     for (final order in [8, 9, 10]) {
       final item = lesson(order);
-      expect(item.review.status, ReviewStatus.approved);
+      expect(
+        item.review.status,
+        order == 10 ? ReviewStatus.pendingReview : ReviewStatus.approved,
+      );
       expect(item.mindMap!.branches.length, greaterThanOrEqualTo(3));
       for (final bank in [item.exercises, item.repeatExercises]) {
         expect(bank, hasLength(10));
@@ -661,6 +776,16 @@ void main() {
     final addition = lesson(12);
     expect(addition.objectives[1].ar, contains('إلا في بعض المسائل'));
     expect(addition.objectives[1].en, contains('semantic idafa'));
+    expect(addition.sections.first.body.ar, contains('تعريفًا'));
+    expect(addition.sections.first.body.ar, contains('تخصيصًا'));
+    expect(addition.sections.first.body.en, contains('verbal idafa'));
+    expect(addition.sections[2].body.ar, contains('طَالِبٍ'));
+    expect(addition.sections[2].body.en, contains('without identifying'));
+    final firstExercise = addition.exercises.first;
+    expect(
+      firstExercise.options.map((option) => option.label.ar),
+      isNot(contains(contains('المحضة'))),
+    );
     final token = addition.sections[1].examples.single.tokens.first;
     expect(token.role.ar, 'مبتدأ وهو مضاف');
     expect(token.grammaticalSign.ar, contains('بلا تنوين'));

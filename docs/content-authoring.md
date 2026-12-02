@@ -92,6 +92,11 @@ The preview also loads `content/drafts/glossary/catalog.json`. Without the
 flag, the app loads the approved lesson catalog and
 `assets/content/glossary.json`.
 
+The preview also uses an unreviewed clarification in the lesson 48 Alfiyya
+reading: at a pause, tāʾ marbūṭa is pronounced as /h/ without a following
+vowel. The approved reading remains unchanged in normal release builds until
+the revised wording has been reviewed.
+
 On 2026-11-26 the owner confirmed that the current draft lessons, draft grammar
 glossary, and Alfiyya readings had been reviewed and approved. The identified
 snapshots were, respectively:
