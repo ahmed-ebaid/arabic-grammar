@@ -71611,8 +71611,8 @@
       },
       "objectives": [
         {
-          "en": "Recognize familiar diptote forms such as أحمد and مساجد without treating every name or broken plural as a diptote.",
-          "ar": "أن تتعرّف إلى أمثلة شائعة للممنوع من الصرف مثل أحمد ومساجد، دون تعميم الحكم على كل علم أو جمع تكسير."
+          "en": "Recognize several common diptote patterns, including proper names, adjectives, and broken plurals, without treating every word in those groups as a diptote.",
+          "ar": "أن تتعرّف إلى أنماط شائعة من الممنوع من الصرف في الأعلام والصفات وجموع التكسير، دون تعميم الحكم على كل كلمة من هذه الأنواع."
         },
         {
           "en": "Explain why a diptote can be in jarr while showing fatha instead of kasra when it has neither ال nor an idafa complement.",
@@ -71792,8 +71792,8 @@
             "ar": "تعرّف إلى الأمثلة ولا تتعجّل الحكم"
           },
           "body": {
-            "en": "Compare مَسْجِد (mosque) with مَسَاجِد (mosques): the plural has an alif followed by two letters and belongs to a pattern called صيغة منتهى الجموع. أحمد is a proper name (عَلَم) on a verb-like pattern; these two features together explain its منع الصرف. Other words need their own grammatical analysis; do not decide from “it is a name” or “it is a broken plural” alone. The Ājurrūmiyya states that fatha marks jarr for the noun that does not decline fully. The rule about ال and idafa is a qualification explained in later grammatical commentaries.",
-            "ar": "قارن المفرد «مَسْجِد» بجمعه «مَسَاجِد»: في الجمع ألف بعدها حرفان، وهو مثال لصيغة تسمّى «صيغة منتهى الجموع». أما «أحمد» فهو اسم عَلَم جاء على وزن يشبه وزن الفعل؛ والعَلَمية ووزن الفعل هما السببان اللذان اجتمعا فيه لمنع الصرف. وتحتاج الكلمات الأخرى إلى نظر في صيغتها وسبب الحكم؛ فلا يكفي أن نقول: هذا علم، أو هذا جمع تكسير. ونصّت الآجرومية على أن الفتحة تكون علامة للخفض في الاسم الذي لا ينصرف، وتُذكر أحوال اقترانه بـ«الـ» والإضافة في الشروح."
+            "en": "Compare مَسْجِد (mosque) with مَسَاجِد (mosques): the plural has an alif followed by two letters and belongs to a pattern called صيغة منتهى الجموع. أحمد is a proper name (عَلَم) on a verb-like pattern; these two features together explain its منع الصرف. The examples below show five other familiar cases and the feature behind each one: إبراهيم is a non-Arabic proper name longer than three letters; فاطمة is a feminine proper name; أحمر is a color adjective on أفعل (feminine فعلاء); عطشان is an adjective on فعلان (feminine فعلى); and مصابيح follows another common صيغة منتهى الجموع pattern. In each sentence the highlighted word is in jarr after a preposition, but takes fatha because it has neither ال nor an idafa complement. These are common patterns, not a rule that every name, adjective, or broken plural is a diptote.",
+            "ar": "قارن المفرد «مَسْجِد» بجمعه «مَسَاجِد»: في الجمع ألف بعدها حرفان، وهو مثال لصيغة تسمّى «صيغة منتهى الجموع». أما «أحمد» فهو اسم عَلَم جاء على وزن يشبه وزن الفعل؛ والعَلَمية ووزن الفعل هما السببان اللذان اجتمعا فيه لمنع الصرف. وتعرض الأمثلة الآتية خمس حالات شائعة أخرى، مع سبب منع كل كلمة: «إبراهيم» عَلَم أعجمي زائد على ثلاثة أحرف، و«فاطمة» عَلَم مؤنث، و«أحمر» صفة على وزن «أفعل» مؤنثها «فعلاء»، و«عطشان» صفة على وزن «فعلان» مؤنثها «فعلى»، و«مصابيح» على صيغة شائعة أخرى من صيغ منتهى الجموع. في كل جملة جاءت الكلمة المطلوبة بعد حرف جر، فهي مجرورة، وعلامة جرها الفتحة لأنها غير مقترنة بـ«الـ» ولا مضافة. هذه أنماط شائعة، وليست حكمًا على كل عَلَم أو صفة أو جمع تكسير."
           },
           "examples": [
             {
@@ -71819,6 +71819,141 @@
                   "reason": {
                     "en": "This diptote has neither ال nor an idafa complement.",
                     "ar": "هذا الممنوع من الصرف لم يقترن بـ«الـ» ولم يقع مضافًا."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "diptote-foreign-name",
+              "vocalized": "تَحَدَّثْتُ إِلَى إِبْرَاهِيمَ",
+              "unvocalized": "تحدثت إلى إبراهيم",
+              "tokens": [
+                {
+                  "text": "إبراهيم",
+                  "vocalized": "إِبْرَاهِيمَ",
+                  "start": 10,
+                  "end": 17,
+                  "role": {
+                    "en": "Proper name of non-Arabic origin, longer than three letters",
+                    "ar": "عَلَم أعجمي زائد على ثلاثة أحرف"
+                  },
+                  "grammarState": "jarr",
+                  "grammaticalSign": {
+                    "en": "Fatha in place of kasra",
+                    "ar": "الفتحة نيابة عن الكسرة"
+                  },
+                  "ending": "َ",
+                  "reason": {
+                    "en": "إبراهيم is a diptote foreign proper name. Governed by إلى, it is in jarr with fatha.",
+                    "ar": "«إبراهيم» عَلَم أعجمي ممنوع من الصرف. جرّه حرف «إلى»، وعلامة جره الفتحة."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "diptote-feminine-name",
+              "vocalized": "سَلَّمْتُ عَلَى فَاطِمَةَ",
+              "unvocalized": "سلمت على فاطمة",
+              "tokens": [
+                {
+                  "text": "فاطمة",
+                  "vocalized": "فَاطِمَةَ",
+                  "start": 9,
+                  "end": 14,
+                  "role": {
+                    "en": "Feminine proper name",
+                    "ar": "عَلَم مؤنث"
+                  },
+                  "grammarState": "jarr",
+                  "grammaticalSign": {
+                    "en": "Fatha in place of kasra",
+                    "ar": "الفتحة نيابة عن الكسرة"
+                  },
+                  "ending": "َ",
+                  "reason": {
+                    "en": "فاطمة is a feminine proper name. It is in jarr after على and takes fatha as its sign.",
+                    "ar": "«فاطمة» عَلَم مؤنث. وهي مجرورة بـ«على»، وعلامة جرها الفتحة."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "diptote-color-adjective",
+              "vocalized": "مَرَرْتُ بِثَوْبٍ أَحْمَرَ",
+              "unvocalized": "مررت بثوب أحمر",
+              "tokens": [
+                {
+                  "text": "أحمر",
+                  "vocalized": "أَحْمَرَ",
+                  "start": 10,
+                  "end": 14,
+                  "role": {
+                    "en": "Color adjective on أفعل; its feminine form is فعلاء",
+                    "ar": "صفة لون على وزن «أفعل» مؤنثها «فعلاء»"
+                  },
+                  "grammarState": "jarr",
+                  "grammaticalSign": {
+                    "en": "Fatha in place of kasra",
+                    "ar": "الفتحة نيابة عن الكسرة"
+                  },
+                  "ending": "َ",
+                  "reason": {
+                    "en": "أحمر describes ثوب and follows it in jarr. As a diptote, it takes fatha here.",
+                    "ar": "«أحمر» نعت لـ«ثوب» ويتبعه في الجر. وهو ممنوع من الصرف، فعلامة جره الفتحة هنا."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "diptote-adjective-fa3lan",
+              "vocalized": "مَرَرْتُ بِرَجُلٍ عَطْشَانَ",
+              "unvocalized": "مررت برجل عطشان",
+              "tokens": [
+                {
+                  "text": "عطشان",
+                  "vocalized": "عَطْشَانَ",
+                  "start": 10,
+                  "end": 15,
+                  "role": {
+                    "en": "Adjective on فعلان; its feminine form is فعلى",
+                    "ar": "صفة على وزن «فعلان» مؤنثها «فعلى»"
+                  },
+                  "grammarState": "jarr",
+                  "grammaticalSign": {
+                    "en": "Fatha in place of kasra",
+                    "ar": "الفتحة نيابة عن الكسرة"
+                  },
+                  "ending": "َ",
+                  "reason": {
+                    "en": "عطشان describes رجل and follows it in jarr. As a diptote, it takes fatha here.",
+                    "ar": "«عطشان» نعت لـ«رجل» ويتبعه في الجر. وهو ممنوع من الصرف، فعلامة جره الفتحة هنا."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "diptote-broken-plural-pattern",
+              "vocalized": "نَظَرْتُ إِلَى مَصَابِيحَ",
+              "unvocalized": "نظرت إلى مصابيح",
+              "tokens": [
+                {
+                  "text": "مصابيح",
+                  "vocalized": "مَصَابِيحَ",
+                  "start": 9,
+                  "end": 15,
+                  "role": {
+                    "en": "Broken plural on a common صيغة منتهى الجموع pattern",
+                    "ar": "جمع تكسير على صيغة شائعة من صيغ منتهى الجموع"
+                  },
+                  "grammarState": "jarr",
+                  "grammaticalSign": {
+                    "en": "Fatha in place of kasra",
+                    "ar": "الفتحة نيابة عن الكسرة"
+                  },
+                  "ending": "َ",
+                  "reason": {
+                    "en": "مصابيح follows a صيغة منتهى الجموع pattern. It is in jarr after إلى and takes fatha here.",
+                    "ar": "«مصابيح» على صيغة منتهى الجموع. وهي مجرورة بـ«إلى»، وعلامة جرها الفتحة هنا."
                   }
                 }
               ]
@@ -72894,10 +73029,10 @@
       ],
       "review": {
         "status": "pendingReview",
-        "contentVersion": "0.1.1",
+        "contentVersion": "0.1.2",
         "reviewer": null,
         "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; this draft is not approved for release."
+        "notes": "Expanded with examples from several common diptote patterns; awaits qualified teacher review and is not approved for release."
       },
       "mindMap": {
         "center": {
@@ -72960,16 +73095,21 @@
           },
           {
             "label": {
-              "en": "Familiar examples",
-              "ar": "أمثلة مشهورة"
+              "en": "Examples from several patterns",
+              "ar": "أمثلة من أنماط متعددة"
             },
             "detail": {
-              "en": "مَسْجِد ← مَسَاجِد: a plural with an alif followed by two letters. أحمد is a proper name on a verb-like pattern.",
-              "ar": "«مَسْجِد ← مَسَاجِد»: جمع فيه ألف بعدها حرفان. و«أحمد» عَلَم على وزن يشبه الفعل."
+              "en": "Names: أحمد، إبراهيم، فاطمة. Adjectives: أحمر، عطشان. Broken plurals on صيغة منتهى الجموع: مساجد، مصابيح. These are examples, not a rule for every name or plural.",
+              "ar": "أعلام: «أحمد، إبراهيم، فاطمة». وصفات: «أحمر، عطشان». وجموع على صيغة منتهى الجموع: «مساجد، مصابيح». هذه أمثلة، لا حكم عام على كل عَلَم أو جمع."
             },
             "examples": [
-              "إِلَى مَسَاجِدَ",
-              "بِأَحْمَدَ"
+              "مَرَرْتُ بِأَحْمَدَ",
+              "تَحَدَّثْتُ إِلَى إِبْرَاهِيمَ",
+              "سَلَّمْتُ عَلَى فَاطِمَةَ",
+              "مَرَرْتُ بِثَوْبٍ أَحْمَرَ",
+              "مَرَرْتُ بِرَجُلٍ عَطْشَانَ",
+              "نَظَرْتُ إِلَى مَسَاجِدَ",
+              "نَظَرْتُ إِلَى مَصَابِيحَ"
             ]
           }
         ]

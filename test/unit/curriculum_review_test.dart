@@ -24,6 +24,24 @@ void main() {
     );
     expect(forms.body.ar, contains('العَلَمية ووزن الفعل'));
     expect(forms.body.en, contains('alif followed by two letters'));
+    expect(forms.examples, hasLength(6));
+    final variedExamples = forms.examples
+        .where((example) => example.tokens.single.text != 'مساجد')
+        .toList();
+    expect(
+      variedExamples.map((example) => example.tokens.single.text),
+      containsAll(['إبراهيم', 'فاطمة', 'أحمر', 'عطشان', 'مصابيح']),
+    );
+    for (final example in variedExamples) {
+      expect(example.tokens.single.grammarState, GrammarState.jarr);
+      expect(
+        example.tokens.single.grammaticalSign.ar,
+        'الفتحة نيابة عن الكسرة',
+        reason: example.id,
+      );
+    }
+    expect(diptote.review.contentVersion, '0.1.2');
+    expect(diptote.review.status, ReviewStatus.pendingReview);
     final question = diptote.exercises.singleWhere(
       (exercise) => exercise.id == 'lesson-59-ending-07',
     );
