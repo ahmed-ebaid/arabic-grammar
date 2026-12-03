@@ -318,6 +318,12 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
       exercise.id,
       correct: option.isCorrect,
     );
+    if (option.isCorrect) {
+      await widget.progressController.markExerciseSolved(
+        widget.lesson.id,
+        exercise.id,
+      );
+    }
     if (!mounted) {
       return;
     }
@@ -439,11 +445,11 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
 
   void _restoreSolvedExercises() {
     for (final exercise in _activeExercises) {
-      final result = widget.progressController.firstAttemptResult(
+      final solved = widget.progressController.isExerciseSolved(
         widget.lesson.id,
         exercise.id,
       );
-      if (result == true) {
+      if (solved) {
         _solvedExerciseIds.add(exercise.id);
       }
     }

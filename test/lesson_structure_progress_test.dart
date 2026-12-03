@@ -270,6 +270,66 @@ void main() {
     },
   );
 
+  test('persists corrected answers and clears them for a retry', () async {
+    final dir = await Directory.systemTemp.createTemp('lesson-resume-');
+    Hive.init(dir.path);
+    final box = await Hive.openBox<dynamic>('resume-corrected');
+    addTearDown(() async {
+      await box.close();
+      await dir.delete(recursive: true);
+    });
+    final value = lesson();
+    var progress = LessonProgressController(box);
+    await progress.prepareLesson(value);
+    await progress.recordFirstAttempt(value.id, 'a', correct: false);
+    await progress.markExerciseSolved(value.id, 'a');
+    await progress.saveStep(value.id, 1);
+    progress = LessonProgressController(box);
+    expect((await progress.prepareLesson(value)).step, 1);
+    expect(progress.isExerciseSolved(value.id, 'a'), isTrue);
+    expect(progress.firstAttemptResult(value.id, 'a'), isFalse);
+    await progress.restart(value.id);
+    progress = LessonProgressController(box);
+    expect(progress.isExerciseSolved(value.id, 'a'), isFalse);
+  });
+
+  testWidgets('restores a corrected answer after reopening', (tester) async {
+    final value = lesson();
+    final progress = LessonProgressController.inMemory();
+    await tester.pumpWidget(screen(value, progress));
+    await tester.pumpAndSettle();
+
+    Future<void> tapText(String label) async {
+      final target = find.text(label).last;
+      await tester.ensureVisible(target);
+      await tester.tap(target);
+      await tester.pumpAndSettle();
+    }
+
+    await tester.tap(find.byKey(const ValueKey('lessonNextStep')));
+    await tester.pumpAndSettle();
+    await tapText('Wrong');
+    await tapText('Check answer');
+    await tapText('Try again');
+    await tapText('Right');
+    await tapText('Check answer');
+    expect(progress.firstAttemptResult(value.id, 'a'), isFalse);
+    await tester.pumpWidget(const SizedBox());
+
+    await tester.pumpWidget(screen(value, progress));
+    await tester.pumpAndSettle();
+    expect(find.text('Question a'), findsOneWidget);
+    expect(progress.isExerciseSolved(value.id, 'a'), isTrue);
+    expect(progress.firstAttemptResult(value.id, 'a'), isFalse);
+    final next = tester.widget<TextButton>(
+      find.byKey(const ValueKey('lessonNextStep')),
+    );
+    expect(next.onPressed, isNotNull);
+    await tester.tap(find.byKey(const ValueKey('lessonNextStep')));
+    await tester.pumpAndSettle();
+    expect(find.text('Question b'), findsOneWidget);
+  });
+
   testWidgets('added questions count and retry keeps the first result', (
     tester,
   ) async {

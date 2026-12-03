@@ -32,6 +32,9 @@ abstract final class StorageKeys {
   static String lessonAnswer(String lessonId, String exerciseId) =>
       'lesson.$lessonId.answer.$exerciseId';
 
+  static String lessonSolved(String lessonId, String exerciseId) =>
+      'lesson.$lessonId.solved.$exerciseId';
+
   static const practiceTotalAnswered = 'practice.totalAnswered';
   static const practiceTotalCorrect = 'practice.totalCorrect';
   static const practiceSessionsCompleted = 'practice.sessionsCompleted';

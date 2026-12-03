@@ -261,8 +261,7 @@ class _PathCard extends StatelessWidget {
       final lastLesson = catalog.lessons
           .where((candidate) => candidate.id == lastId)
           .firstOrNull;
-      if (lastLesson != null &&
-          !progressController.isCompleted(lastLesson.id)) {
+      if (lastLesson != null) {
         return lastLesson;
       }
     }

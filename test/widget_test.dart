@@ -698,6 +698,33 @@ void main() {
     expect(find.text('تابع'), findsOneWidget);
   });
 
+  testWidgets('continues a previously completed lesson from its saved step', (
+    tester,
+  ) async {
+    final catalog = _draftCatalog();
+    final value = catalog.lessons.first;
+    final progress = LessonProgressController.inMemory();
+    await progress.complete(value.id, 0, mastery: 100);
+    await progress.restart(value.id);
+    await progress.prepareLesson(value);
+    await progress.saveStep(value.id, 1);
+
+    await tester.pumpWidget(
+      ArabicGrammarApp(
+        environment: const AppEnvironment(AppFlavor.production),
+        localeController: LocaleController.inMemory(),
+        lessonProgressController: progress,
+        contentCatalog: catalog,
+      ),
+    );
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.text('تابع الدرس'));
+    await tester.tap(find.text('تابع الدرس'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('الخطوة ٢ من ١٧'), findsOneWidget);
+  });
+
   testWidgets('shows curriculum sources and review status in About', (
     tester,
   ) async {

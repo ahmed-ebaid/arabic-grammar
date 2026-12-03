@@ -25,6 +25,7 @@ class LessonProgressController extends ChangeNotifier {
   final Map<String, int> _mastery = {};
   final Map<String, int> _attempts = {};
   final Map<String, bool> _answers = {};
+  final Set<String> _solvedExercises = {};
   final Map<String, String> _structures = {};
   final Map<String, String> _exerciseBanks = {};
   final Map<String, bool> _attemptFinished = {};
@@ -220,6 +221,19 @@ class LessonProgressController extends ChangeNotifier {
     return _answers[key] ?? _box?.get(key) as bool?;
   }
 
+  bool isExerciseSolved(String lessonId, String exerciseId) {
+    final key = StorageKeys.lessonSolved(lessonId, exerciseId);
+    return _solvedExercises.contains(key) ||
+        (_box?.get(key) as bool? ?? false) ||
+        firstAttemptResult(lessonId, exerciseId) == true;
+  }
+
+  Future<void> markExerciseSolved(String lessonId, String exerciseId) async {
+    final key = StorageKeys.lessonSolved(lessonId, exerciseId);
+    _solvedExercises.add(key);
+    await _box?.put(key, true);
+  }
+
   Future<void> recordFirstAttempt(
     String lessonId,
     String exerciseId, {
@@ -283,13 +297,16 @@ class LessonProgressController extends ChangeNotifier {
     _steps[lessonId] = 0;
     _lastActiveLessonId = lessonId;
     final answerPrefix = 'lesson.$lessonId.answer.';
+    final solvedPrefix = 'lesson.$lessonId.solved.';
     final keys = {
       ..._answers.keys.where((key) => key.startsWith(answerPrefix)),
+      ..._solvedExercises.where((key) => key.startsWith(solvedPrefix)),
       ...?_box?.keys.whereType<String>().where(
-        (key) => key.startsWith(answerPrefix),
+        (key) => key.startsWith(answerPrefix) || key.startsWith(solvedPrefix),
       ),
     };
     _answers.removeWhere((key, _) => key.startsWith(answerPrefix));
+    _solvedExercises.removeWhere((key) => key.startsWith(solvedPrefix));
     await _box?.deleteAll(keys);
     _structures.remove(lessonId);
     _exerciseBanks.remove(lessonId);
