@@ -75,3 +75,21 @@ verified review date. No institutional endorsement is claimed.
 The approved draft catalog is version `1.0.1`; its UTF-8 file SHA-256 is
 `0c9b62e6b4c2e6438c597fae614894afaa06ba6db407aeff03e034367c18544f`.
 Each changed lesson also records a snapshot hash excluding review metadata.
+
+## Full curriculum review confirmed on 2026-12-05
+
+The owner confirmed that teacher Sherif reviewed and approved the current
+59-lesson curriculum for release. The versioned Arabic review export is
+`arabic-grammar-curriculum-review-2026-12-05.docx`; it records the SHA-256 of
+the exact source JSON snapshot.
+
+| Field | Record |
+| --- | --- |
+| Reviewer name and qualifications | Sherif, teacher; qualifications were not recorded in this project |
+| Institutional affiliation, if applicable and authorized to publish | Not provided |
+| Review date | Owner confirmation recorded on 2026-12-05; the teacher's independent review date is not verified |
+| Curriculum version and SHA-256 | `1.2.0` — `438c7d9529e68f0ca5b9a6b0a453e174b1aa06a167f4682a94ba6666ec2a419e` |
+| Lessons reviewed | All 59 lessons |
+| Blocking findings remaining | None reported by the owner |
+| Decision: approved, revise and resubmit, or not approved | Approved, per owner confirmation |
+| Permission to identify the reviewer publicly | Not provided; no public identification or institutional endorsement is claimed |

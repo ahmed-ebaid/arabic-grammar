@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1.1.0",
+  "contentVersion": "1.2.0",
   "levels": [
     {
       "id": "level_01",
@@ -1235,11 +1235,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): ae57d5c1a88954d1e917503b1b2f30e31b2a773b8e622ced4ee8358b58b55d00."
       },
       "mindMap": {
         "center": {
@@ -2093,11 +2093,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): df7078a83fd186f9d5916b10e371e24268e7ce5f26c676e480957d0dab6c6023."
       },
       "repeatExercises": [
         {
@@ -3381,11 +3381,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 88e99877a629bb37f8ff8ec88afb5343de05c7fdcea29cebed0bb5067caf8d64."
       },
       "repeatExercises": [
         {
@@ -4679,11 +4679,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 31927508449b44efe11a85de524d066c17e5b54147b94b818dcb5d825c065318."
       },
       "repeatExercises": [
         {
@@ -5970,11 +5970,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): ceadef15cf29aead169b71b4476f3a3ae30acde449a56040ed0ee14abcd83b28."
       },
       "repeatExercises": [
         {
@@ -7316,11 +7316,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 2339ee5f717890796a77dd7879eea139334f46d804b1010c07d2ee23ab51da12."
       },
       "repeatExercises": [
         {
@@ -9204,11 +9204,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 054ec9122ee9413bd7163ea1eb956209e2df293ffc66e121ea2d4432356af5b9."
       },
       "mindMap": {
         "center": {
@@ -12760,11 +12760,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 517a9ab84606a3fcc14339f86f7006e434eef0b615b821473b64e348e5348eb1."
       },
       "mindMap": {
         "center": {
@@ -15289,11 +15289,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Expanded explanations and revised wording require qualified teacher review in Arabic and English before release. The previous 1.1.0 lesson remains approved in the release catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): d24f9745ac66b9e103a2f806999f0b658afe823e4a1ea534f6d48c99f9257ca5."
       },
       "mindMap": {
         "center": {
@@ -19967,11 +19967,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 03fac609f7506d7bc717a7933dccd4c0a7611312fae0c268cd260a422d3e5bdd."
       },
       "mindMap": {
         "center": {
@@ -21132,11 +21132,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 9e1338af3bef8ee7c5b87e6088e9b8ad18517d9c42b8632ed387f0376dfbf6bb."
       },
       "mindMap": {
         "center": {
@@ -28352,11 +28352,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 94ba17f409185ac2ce8fc303052bcee261fe38051d809435083eb6080d875788."
       },
       "mindMap": {
         "center": {
@@ -30718,11 +30718,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 7e06ba6cc94ce5b4d9264028e7b7f46b09b55d68cad04dc28a53acf8542b8079."
       },
       "mindMap": {
         "center": {
@@ -36419,11 +36419,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): bce5b3f042f0b8ce01e4c96b35f186efbda7153b2d9d96d4887b23fadc30dbd3."
       },
       "mindMap": {
         "center": {
@@ -50271,11 +50271,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 8e2b3a36a0390b9bc4a31153d07c504b62f9ab7f12fd649adac0a509765bc024."
       },
       "mindMap": {
         "center": {
@@ -53738,11 +53738,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 81dd8d422ad6f24e745e7613a8b733eb76175a15e45aec1e175093126cb4e327."
       },
       "mindMap": {
         "center": {
@@ -58493,11 +58493,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): ae05ba8be6bb553739008b226454ead300785594210545339e5b8393ed20e2b9."
       },
       "mindMap": {
         "center": {
@@ -62404,11 +62404,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "1.1.1",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Clarity revisions await qualified teacher review; the approved 1.1.0 remains in the production catalog."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): f2628ba6dbd4a1ce0dbd51a28aef5e333b1ecbd95da98cbf765288b998c893a6."
       },
       "mindMap": {
         "center": {
@@ -73028,11 +73028,11 @@
         }
       ],
       "review": {
-        "status": "pendingReview",
+        "status": "approved",
         "contentVersion": "0.1.2",
-        "reviewer": null,
-        "reviewedAt": null,
-        "notes": "Expanded with examples from several common diptote patterns; awaits qualified teacher review and is not approved for release."
+        "reviewer": "Sherif",
+        "reviewedAt": "2026-12-05",
+        "notes": "The owner confirmed that Sherif reviewed and approved this lesson in Arabic and English on 2026-12-05. Lesson snapshot SHA-256 (excluding review metadata; sorted compact JSON, UTF-8): 467f0cac9598fd6c3886e9639178056a6fe27616b9fa37b659129e61811ddc0e."
       },
       "mindMap": {
         "center": {

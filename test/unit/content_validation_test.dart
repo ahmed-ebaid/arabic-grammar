@@ -39,7 +39,7 @@ void main() {
       final issues = ContentValidator.validate(catalog);
 
       expect(issues, isEmpty);
-      expect(catalog.contentVersion, '1.1.0');
+      expect(catalog.contentVersion, '1.2.0');
       expect(catalog.levels, hasLength(7));
       expect(catalog.lessons, hasLength(59));
       expect(catalog.lessons.first.title.en, 'Why endings change');
@@ -66,35 +66,9 @@ void main() {
               ),
         ),
       );
-      const pendingLessons = {
-        'lesson_01',
-        'lesson_02',
-        'lesson_03',
-        'lesson_04',
-        'lesson_05',
-        'lesson_06',
-        'lesson_07',
-        'lesson_10',
-        'lesson_12',
-        'lesson_16',
-        'lesson_17',
-        'lesson_23',
-        'lesson_25',
-        'lesson_30',
-        'lesson_41',
-        'lesson_44',
-        'lesson_48',
-        'lesson_51',
-      };
-      for (final lesson in catalog.lessons.take(58)) {
-        if (pendingLessons.contains(lesson.id)) {
-          expect(lesson.review.status, ReviewStatus.pendingReview);
-          expect(lesson.review.reviewer, isNull);
-          expect(lesson.review.reviewedAt, isNull);
-        } else {
-          expect(lesson.review.status, ReviewStatus.approved);
-          expect(lesson.review.reviewer, 'Sherif');
-        }
+      for (final lesson in catalog.lessons) {
+        expect(lesson.review.status, ReviewStatus.approved);
+        expect(lesson.review.reviewer, 'Sherif');
         expect(
           lesson.repeatExercises,
           hasLength(lesson.exercises.length),
@@ -102,9 +76,8 @@ void main() {
         );
       }
       expect(catalog.lessons.last.id, 'lesson_59');
-      expect(catalog.lessons.last.review.status, ReviewStatus.pendingReview);
-      expect(catalog.lessons.last.review.reviewer, isNull);
-      expect(catalog.lessons.last.review.reviewedAt, isNull);
+      expect(catalog.lessons.last.review.status, ReviewStatus.approved);
+      expect(catalog.lessons.last.review.reviewer, 'Sherif');
       expect(catalog.lessons[6].repeatExercises, hasLength(10));
       expect(catalog.lessons.last.repeatExercises, hasLength(10));
       expect(catalog.levels.map((level) => level.lessonIds.last), [
@@ -116,6 +89,13 @@ void main() {
         'lesson_50',
         'lesson_58',
       ]);
+      final levelTwo = catalog.levels.singleWhere(
+        (level) => level.id == 'level_02',
+      );
+      expect(
+        levelTwo.lessonIds.indexOf('lesson_59'),
+        levelTwo.lessonIds.indexOf('lesson_12') + 1,
+      );
     });
 
     test('rejects unapproved lessons from a release catalog', () {
@@ -291,9 +271,9 @@ void main() {
     ).load();
 
     expect(catalog.schemaVersion, 1);
-    expect(catalog.contentVersion, '1.1.0');
+    expect(catalog.contentVersion, '1.2.0');
     expect(catalog.levels, hasLength(7));
-    expect(catalog.lessons, hasLength(58));
+    expect(catalog.lessons, hasLength(59));
   });
 
   test('reviewed lessons are promoted to the release catalog', () {
@@ -305,7 +285,7 @@ void main() {
       for (final item in release['lessons'] as List<Object?>)
         (item as Map<String, Object?>)['id'] as String: item,
     };
-    expect(releaseLessons, hasLength(58));
+    expect(releaseLessons, hasLength(59));
     for (final item in draft['lessons'] as List<Object?>) {
       final lesson = item as Map<String, Object?>;
       if ((lesson['review'] as Map<String, Object?>)['status'] != 'approved') {
@@ -316,7 +296,7 @@ void main() {
       expect(review['status'], 'approved', reason: '${lesson['id']}');
       expect(bundled, equals(lesson), reason: '${lesson['id']}');
     }
-    expect(releaseLessons.containsKey('lesson_59'), isFalse);
+    expect(releaseLessons.containsKey('lesson_59'), isTrue);
   });
 
   test(
@@ -334,7 +314,7 @@ void main() {
           (lesson) => lesson.id == id,
         );
         expect(bundled.review.status, ReviewStatus.approved);
-        expect(bundled.review.contentVersion, '1.1.0');
+        expect(bundled.review.contentVersion, draft.review.contentVersion);
         expect(bundled.sections.first.body.ar, draft.sections.first.body.ar);
         expect(bundled.sections.first.body.en, draft.sections.first.body.en);
         expect(bundled.sections.first.body.ar, contains('جاءَ هذا'));
@@ -388,7 +368,7 @@ void main() {
     ).lessons.map((lesson) => lesson.id).toSet();
 
     expect(glossary.schemaVersion, 1);
-    expect(glossary.terms, hasLength(99));
+    expect(glossary.terms, hasLength(100));
     expect(
       glossary.terms.map((term) => term.id).toSet(),
       hasLength(glossary.terms.length),

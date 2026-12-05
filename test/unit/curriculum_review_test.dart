@@ -41,7 +41,7 @@ void main() {
       );
     }
     expect(diptote.review.contentVersion, '0.1.2');
-    expect(diptote.review.status, ReviewStatus.pendingReview);
+    expect(diptote.review.status, ReviewStatus.approved);
     final question = diptote.exercises.singleWhere(
       (exercise) => exercise.id == 'lesson-59-ending-07',
     );
@@ -650,35 +650,9 @@ void main() {
   });
 
   test('lessons have mind maps and complete exercise banks', () {
-    const pendingOrders = {
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      10,
-      12,
-      16,
-      17,
-      23,
-      25,
-      30,
-      41,
-      44,
-      48,
-      51,
-    };
-    for (var order = 1; order <= 58; order++) {
+    for (var order = 1; order <= 59; order++) {
       final item = lesson(order);
-      expect(
-        item.review.status,
-        pendingOrders.contains(order)
-            ? ReviewStatus.pendingReview
-            : ReviewStatus.approved,
-        reason: item.id,
-      );
+      expect(item.review.status, ReviewStatus.approved, reason: item.id);
       expect(item.mindMap, isNotNull, reason: item.id);
       expect(
         item.mindMap!.branches.length,
@@ -724,10 +698,7 @@ void main() {
   test('level 2 lessons have interactive practice', () {
     for (final order in [8, 9, 10]) {
       final item = lesson(order);
-      expect(
-        item.review.status,
-        order == 10 ? ReviewStatus.pendingReview : ReviewStatus.approved,
-      );
+      expect(item.review.status, ReviewStatus.approved);
       expect(item.mindMap!.branches.length, greaterThanOrEqualTo(3));
       for (final bank in [item.exercises, item.repeatExercises]) {
         expect(bank, hasLength(10));
@@ -750,45 +721,36 @@ void main() {
     );
   });
 
-  test(
-    'diptote draft follows idafa in Level 2 without changing release order',
-    () {
-      final diptote = catalog.lessons.singleWhere(
-        (item) => item.id == 'lesson_59',
-      );
-      final levelTwo = catalog.levels.singleWhere(
-        (level) => level.id == 'level_02',
-      );
+  test('approved diptote follows idafa in Level 2 in the release catalog', () {
+    final diptote = catalog.lessons.singleWhere(
+      (item) => item.id == 'lesson_59',
+    );
+    final levelTwo = catalog.levels.singleWhere(
+      (level) => level.id == 'level_02',
+    );
 
-      expect(diptote.order, 59);
-      expect(diptote.prerequisites, ['lesson_12']);
-      expect(diptote.review.status, ReviewStatus.pendingReview);
-      expect(diptote.review.reviewer, isNull);
-      expect(diptote.review.reviewedAt, isNull);
-      expect(diptote.exercises, hasLength(10));
-      expect(diptote.repeatExercises, hasLength(10));
-      expect(diptote.mindMap!.branches.length, greaterThanOrEqualTo(3));
-      expect(
-        diptote.sections.first.body.en,
-        contains('not an unchanging word'),
-      );
-      expect(
-        diptote.sections.first.body.ar,
-        contains('ليس اسمًا لا يتغير آخره'),
-      );
-      expect(
-        levelTwo.lessonIds.indexOf('lesson_59'),
-        levelTwo.lessonIds.indexOf('lesson_12') + 1,
-      );
+    expect(diptote.order, 59);
+    expect(diptote.prerequisites, ['lesson_12']);
+    expect(diptote.review.status, ReviewStatus.approved);
+    expect(diptote.review.reviewer, 'Sherif');
+    expect(diptote.review.reviewedAt, isNotNull);
+    expect(diptote.exercises, hasLength(10));
+    expect(diptote.repeatExercises, hasLength(10));
+    expect(diptote.mindMap!.branches.length, greaterThanOrEqualTo(3));
+    expect(diptote.sections.first.body.en, contains('not an unchanging word'));
+    expect(diptote.sections.first.body.ar, contains('ليس اسمًا لا يتغير آخره'));
+    expect(
+      levelTwo.lessonIds.indexOf('lesson_59'),
+      levelTwo.lessonIds.indexOf('lesson_12') + 1,
+    );
 
-      final jarrExample = diptote.sections.first.examples.first;
-      expect(jarrExample.tokens.single.grammarState, GrammarState.jarr);
-      expect(
-        jarrExample.tokens.single.grammaticalSign.en,
-        'Fatha in place of kasra',
-      );
-    },
-  );
+    final jarrExample = diptote.sections.first.examples.first;
+    expect(jarrExample.tokens.single.grammarState, GrammarState.jarr);
+    expect(
+      jarrExample.tokens.single.grammaticalSign.en,
+      'Fatha in place of kasra',
+    );
+  });
 
   test('semantic idafa is qualified rather than overgeneralized', () {
     final addition = lesson(12);

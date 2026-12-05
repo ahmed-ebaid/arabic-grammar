@@ -70,12 +70,56 @@ Future<void> main(List<String> arguments) async {
   final releaseLessons = (releaseJson['lessons'] as List<Object?>)
       .cast<Map<String, Object?>>();
 
+  final alreadyReleased = releaseLessons.any(
+    (lesson) => lesson['id'] == sourceId,
+  );
   releaseLessons.removeWhere((lesson) => lesson['id'] == sourceId);
   releaseLessons.add(sourceLesson);
   releaseLessons.sort(
     (first, second) =>
         (first['order'] as int).compareTo(second['order'] as int),
   );
+  if (!alreadyReleased) {
+    final sourceLevels = (sourceJson['levels'] as List<Object?>)
+        .cast<Map<String, Object?>>();
+    final sourceLevel = sourceLevels
+        .where(
+          (level) => (level['lessonIds'] as List<Object?>).contains(sourceId),
+        )
+        .firstOrNull;
+    if (sourceLevel == null) {
+      stderr.writeln(
+        'The source lesson is not assigned to a curriculum level.',
+      );
+      exitCode = 1;
+      return;
+    }
+
+    final releaseLevels = (releaseJson['levels'] as List<Object?>)
+        .cast<Map<String, Object?>>();
+    final releaseLevel = releaseLevels
+        .where((level) => level['id'] == sourceLevel['id'])
+        .firstOrNull;
+    if (releaseLevel == null) {
+      stderr.writeln(
+        'The source lesson level is missing from the release catalog.',
+      );
+      exitCode = 1;
+      return;
+    }
+
+    final sourceLevelIds = (sourceLevel['lessonIds'] as List<Object?>);
+    final releaseLevelIds = List<Object?>.from(
+      releaseLevel['lessonIds'] as List<Object?>,
+    );
+    final sourceIndex = sourceLevelIds.indexOf(sourceId);
+    final insertionIndex = sourceLevelIds
+        .take(sourceIndex)
+        .where(releaseLevelIds.contains)
+        .length;
+    releaseLevelIds.insert(insertionIndex, sourceId);
+    releaseLevel['lessonIds'] = releaseLevelIds;
+  }
   releaseJson['contentVersion'] = sourceJson['contentVersion'];
   releaseJson['lessons'] = releaseLessons;
 

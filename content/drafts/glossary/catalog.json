@@ -2067,6 +2067,25 @@
         "lesson_43",
         "lesson_56"
       ]
+    },
+    {
+      "id": "mamnu-min-al-sarf",
+      "term": {
+        "en": "Diptote (partially declinable noun)",
+        "ar": "الممنوع من الصرف"
+      },
+      "transliteration": "al-mamnūʿ min aṣ-ṣarf",
+      "definition": {
+        "en": "A noun that does not take tanwin and, unless it has ال or is in an idafa, takes fatha instead of kasra in jarr.",
+        "ar": "اسم لا يقبل التنوين، ويُجر بالفتحة نيابة عن الكسرة إذا خلا من «أل» والإضافة."
+      },
+      "example": {
+        "en": "In «مَرَرْتُ بِمَسَاجِدَ», مساجد is in jarr after the preposition and takes fatha as a diptote.",
+        "ar": "في «مَرَرْتُ بِمَسَاجِدَ»، «مساجد» مجرورة بالباء، وعلامة جرها الفتحة لأنها ممنوعة من الصرف."
+      },
+      "lessonIds": [
+        "lesson_59"
+      ]
     }
   ]
 }

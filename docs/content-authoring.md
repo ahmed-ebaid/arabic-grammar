@@ -157,5 +157,7 @@ dart run tool/promote_lesson.dart \
 When the source contains the full draft catalog, specify the lesson ID so only
 that lesson is promoted. The command refuses unapproved draft catalogs,
 replaces the selected lesson with the same stable ID, sorts lessons by order,
-and validates the complete release catalog before writing it. A single-lesson
-source may omit `--lesson` when its catalog also satisfies release validation.
+adds a newly promoted lesson to its source curriculum level in the same relative
+position, and validates the complete release catalog before writing it. A
+single-lesson source may omit `--lesson` when its catalog also satisfies release
+validation.

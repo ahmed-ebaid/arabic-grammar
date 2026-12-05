@@ -11,6 +11,7 @@ omitted so reviewers assess exactly what ships.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 from datetime import datetime, timezone
@@ -57,6 +58,7 @@ SECTION_TYPE_AR = {
     "introduction": "تمهيد",
     "ruleSummary": "ملخّص القاعدة",
     "workedExample": "مثال محلول",
+    "checkpoint": "تحقّق من الفهم",
 }
 
 REVIEW_STATUS_AR = {
@@ -352,6 +354,7 @@ def add_front_matter(
     document: Document,
     catalog: dict[str, Any],
     generated_at: datetime,
+    source_sha256: str,
 ) -> None:
     add_heading_ar(document, "وثيقة مراجعة منهج إعراب", level=0)
     add_paragraph_ar(
@@ -378,6 +381,10 @@ def add_front_matter(
         cells = table.add_row().cells
         set_cell_text(cells[0], label, bold=True)
         set_cell_text(cells[1], value)
+
+    hash_paragraph = document.add_paragraph()
+    hash_paragraph.alignment = WD_ALIGN_PARAGRAPH.LEFT
+    hash_paragraph.add_run(f"Source JSON SHA-256: {source_sha256}")
 
     add_heading_ar(document, "إرشادات المراجعة", level=1)
     for instruction in [
@@ -426,6 +433,7 @@ def apply_section_rtl(document: Document) -> None:
 def export(source_path: Path, output_path: Path) -> None:
     source_bytes = source_path.read_bytes()
     catalog = json.loads(source_bytes)
+    source_sha256 = hashlib.sha256(source_bytes).hexdigest()
     generated_at = datetime.now(timezone.utc)
     levels_by_lesson = {
         lesson_id: level
@@ -436,7 +444,7 @@ def export(source_path: Path, output_path: Path) -> None:
 
     document = Document()
     configure_document(document)
-    add_front_matter(document, catalog, generated_at)
+    add_front_matter(document, catalog, generated_at, source_sha256)
     for index, lesson in enumerate(catalog["lessons"]):
         add_lesson(
             document,
