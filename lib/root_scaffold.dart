@@ -318,7 +318,11 @@ class _RootScaffoldState extends State<RootScaffold>
       case _AppMenuAction.about:
         Navigator.of(context).push(
           MaterialPageRoute<void>(
-            builder: (_) => AboutScreen(contentCatalog: widget.contentCatalog),
+            builder: (_) => AboutScreen(
+              contentCatalog: widget.contentCatalog,
+              onEnableReviewerAccess:
+                  widget.subscriptionController.enableAndroidReviewerAccess,
+            ),
           ),
         );
         return;

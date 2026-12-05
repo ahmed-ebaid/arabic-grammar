@@ -1,8 +1,10 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
+import 'package:hive_flutter/hive_flutter.dart';
 import 'package:purchases_flutter/purchases_flutter.dart';
 
 import '../config/app_environment.dart';
+import '../storage/storage_keys.dart';
 import 'subscription_configuration.dart';
 
 const plusEntitlementId = 'plus';
@@ -49,15 +51,19 @@ class SubscriptionController extends ChangeNotifier {
     this._gateway, {
     this.configurationFailed = false,
     this.isInternalTestAccess = false,
+    this.settingsBox,
   });
 
-  factory SubscriptionController.unconfigured() =>
-      SubscriptionController._(null);
+  factory SubscriptionController.unconfigured({Box<dynamic>? settingsBox}) =>
+      SubscriptionController._(null, settingsBox: settingsBox);
 
-  factory SubscriptionController.withGateway(SubscriptionGateway gateway) =>
-      SubscriptionController._(gateway);
+  factory SubscriptionController.withGateway(
+    SubscriptionGateway gateway, {
+    Box<dynamic>? settingsBox,
+  }) => SubscriptionController._(gateway, settingsBox: settingsBox);
 
   final SubscriptionGateway? _gateway;
+  final Box<dynamic>? settingsBox;
   final bool configurationFailed;
   final bool isInternalTestAccess;
   final List<SubscriptionPackageOption> _packages = [];
@@ -66,22 +72,34 @@ class SubscriptionController extends ChangeNotifier {
   bool _isPurchasing = false;
   bool _isRestoring = false;
   bool _isPlusActive = false;
+  bool _androidReviewerAccessEnabled = false;
 
   bool get isConfigured => _gateway != null;
   bool get isPurchasing => _isPurchasing;
   bool get isRestoring => _isRestoring;
   bool get isBusy => _isPurchasing || _isRestoring;
   bool get isPlusActive => _isPlusActive;
-  bool get hasPlusAccess => isInternalTestAccess || isPlusActive;
+  bool get isAndroidReviewerAccess =>
+      defaultTargetPlatform == TargetPlatform.android &&
+      (_androidReviewerAccessEnabled ||
+          (settingsBox?.get(StorageKeys.androidReviewerAccess) as bool? ??
+              false));
+  bool get hasPlusAccess =>
+      isInternalTestAccess || isPlusActive || isAndroidReviewerAccess;
   List<SubscriptionPackageOption> get packages => List.unmodifiable(_packages);
   SubscriptionOfferingStatus get offeringStatus => _offeringStatus;
 
   static Future<SubscriptionController> configureFromEnvironment({
     SubscriptionConfiguration configuration =
         const SubscriptionConfiguration.fromDefines(),
+    Box<dynamic>? settingsBox,
   }) async {
     if (configuration.grantsInternalTestAccess(defaultTargetPlatform)) {
-      return SubscriptionController._(null, isInternalTestAccess: true);
+      return SubscriptionController._(
+        null,
+        isInternalTestAccess: true,
+        settingsBox: settingsBox,
+      );
     }
     try {
       final apiKey = configuration.apiKeyFor(
@@ -90,11 +108,12 @@ class SubscriptionController extends ChangeNotifier {
         isRelease: kReleaseMode,
       );
       if (apiKey.isEmpty) {
-        return SubscriptionController.unconfigured();
+        return SubscriptionController.unconfigured(settingsBox: settingsBox);
       }
       await Purchases.configure(PurchasesConfiguration(apiKey));
       final controller = SubscriptionController.withGateway(
         _RevenueCatSubscriptionGateway(),
+        settingsBox: settingsBox,
       );
       Purchases.addCustomerInfoUpdateListener(controller._updateCustomerInfo);
       try {
@@ -105,11 +124,30 @@ class SubscriptionController extends ChangeNotifier {
       return controller;
     } on PlatformException catch (error, stackTrace) {
       debugPrint('RevenueCat configuration failed: $error\n$stackTrace');
-      return SubscriptionController._(null, configurationFailed: true);
+      return SubscriptionController._(
+        null,
+        configurationFailed: true,
+        settingsBox: settingsBox,
+      );
     } on StateError catch (error, stackTrace) {
       debugPrint('RevenueCat configuration failed: $error\n$stackTrace');
-      return SubscriptionController._(null, configurationFailed: true);
+      return SubscriptionController._(
+        null,
+        configurationFailed: true,
+        settingsBox: settingsBox,
+      );
     }
+  }
+
+  Future<bool> enableAndroidReviewerAccess() async {
+    if (defaultTargetPlatform != TargetPlatform.android ||
+        isAndroidReviewerAccess) {
+      return false;
+    }
+    _androidReviewerAccessEnabled = true;
+    await settingsBox?.put(StorageKeys.androidReviewerAccess, true);
+    notifyListeners();
+    return true;
   }
 
   void _updateCustomerInfo(CustomerInfo customerInfo) {

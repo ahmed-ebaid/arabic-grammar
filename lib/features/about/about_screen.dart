@@ -1,3 +1,6 @@
+import 'dart:async';
+
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 
@@ -7,9 +10,14 @@ import '../../core/models/content_models.dart';
 import '../../l10n/app_localizations.dart';
 
 class AboutScreen extends StatefulWidget {
-  const AboutScreen({this.contentCatalog, super.key});
+  const AboutScreen({
+    this.contentCatalog,
+    this.onEnableReviewerAccess,
+    super.key,
+  });
 
   final ContentCatalog? contentCatalog;
+  final Future<bool> Function()? onEnableReviewerAccess;
 
   @override
   State<AboutScreen> createState() => _AboutScreenState();
@@ -17,6 +25,8 @@ class AboutScreen extends StatefulWidget {
 
 class _AboutScreenState extends State<AboutScreen> {
   late final Future<PackageInfo> _packageInfo = PackageInfo.fromPlatform();
+  DateTime? _firstVersionTapAt;
+  int _versionTapCount = 0;
   late final Future<ContentCatalog> _catalog = widget.contentCatalog == null
       ? _loadCatalog()
       : Future.value(widget.contentCatalog);
@@ -67,10 +77,21 @@ class _AboutScreenState extends State<AboutScreen> {
                       return const LinearProgressIndicator();
                     }
                     final info = snapshot.data!;
-                    return Text(
+                    final version = Text(
                       l10n.aboutAppVersion(info.version),
                       textDirection: TextDirection.ltr,
                       textAlign: TextAlign.start,
+                    );
+                    if (defaultTargetPlatform != TargetPlatform.android ||
+                        widget.onEnableReviewerAccess == null) {
+                      return version;
+                    }
+                    return InkWell(
+                      onTap: _handleVersionTap,
+                      child: Padding(
+                        padding: const EdgeInsets.symmetric(vertical: 4),
+                        child: version,
+                      ),
                     );
                   },
                 ),
@@ -135,6 +156,32 @@ class _AboutScreenState extends State<AboutScreen> {
 
   static Future<ContentCatalog> _loadCatalog() async {
     return const ContentRepository().load();
+  }
+
+  void _handleVersionTap() {
+    final now = DateTime.now();
+    if (_firstVersionTapAt == null ||
+        now.difference(_firstVersionTapAt!) > const Duration(seconds: 5)) {
+      _firstVersionTapAt = now;
+      _versionTapCount = 0;
+    }
+    _versionTapCount++;
+    if (_versionTapCount < 7) return;
+    _firstVersionTapAt = null;
+    _versionTapCount = 0;
+    unawaited(_enableReviewerAccess());
+  }
+
+  Future<void> _enableReviewerAccess() async {
+    final enabled = await widget.onEnableReviewerAccess?.call() ?? false;
+    if (!mounted || !enabled) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text(
+          AppLocalizations.of(context).androidReviewerAccessEnabled,
+        ),
+      ),
+    );
   }
 }
 

@@ -17,7 +17,9 @@ Future<void> main() async {
   final progressBox = await Hive.openBox<dynamic>(StorageKeys.progressBox);
   final contentCatalog = await const ContentRepository().load();
   final subscriptionController =
-      await SubscriptionController.configureFromEnvironment();
+      await SubscriptionController.configureFromEnvironment(
+        settingsBox: settingsBox,
+      );
   final progressController = LessonProgressController(progressBox);
   await progressController.initializeLessonUpdates(contentCatalog.lessons);
 

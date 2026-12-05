@@ -93,6 +93,8 @@ class _LessonsScreenState extends State<LessonsScreen> {
         .toList(growable: false);
     final isPlusLevel = level.order > 1;
     final hasPlus = widget.subscriptionController.hasPlusAccess;
+    final reviewerAccess =
+        widget.subscriptionController.isAndroidReviewerAccess;
     return [
       Card(
         color: isPlusLevel
@@ -143,9 +145,11 @@ class _LessonsScreenState extends State<LessonsScreen> {
           hasScore:
               widget.progressController.attemptsFor(entry.$2.id) > 0 ||
               widget.progressController.isCompleted(entry.$2.id),
-          unlocked: entry.$2.prerequisites.every(
-            widget.progressController.isCompleted,
-          ),
+          unlocked:
+              reviewerAccess ||
+              entry.$2.prerequisites.every(
+                widget.progressController.isCompleted,
+              ),
           premiumLocked: isPlusLevel && !hasPlus,
           onTap: () => isPlusLevel && !hasPlus
               ? _openPlusPaywall()

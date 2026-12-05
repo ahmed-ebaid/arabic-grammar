@@ -376,6 +376,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get aboutAppVersionError => 'تعذّر تحميل إصدار التطبيق.';
 
   @override
+  String get androidReviewerAccessEnabled =>
+      'تم تفعيل وصول المراجع على هذا الجهاز.';
+
+  @override
   String get aboutPurposeTitle => 'هدفنا';
 
   @override

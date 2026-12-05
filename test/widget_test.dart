@@ -14,6 +14,7 @@ import 'package:arabic_grammar/core/user/user_data_controller.dart';
 import 'package:arabic_grammar/shared/widgets/young_learner_mascot.dart';
 import 'package:arabic_grammar/shared/widgets/course_completion_celebration.dart';
 import 'package:arabic_grammar/features/home/home_screen.dart';
+import 'package:arabic_grammar/features/about/about_screen.dart';
 import 'package:arabic_grammar/features/lessons/lesson_detail_screen.dart';
 import 'package:arabic_grammar/features/practice/practice_screen.dart';
 import 'package:arabic_grammar/l10n/app_localizations.dart';
@@ -819,6 +820,48 @@ void main() {
 
     expect(find.text('المرجع: الآجرومية'), findsOneWidget);
     expect(find.textContaining('ابن آجروم'), findsOneWidget);
+  });
+
+  testWidgets('Android About version multi-tap enables reviewer access', (
+    tester,
+  ) async {
+    debugDefaultTargetPlatformOverride = TargetPlatform.android;
+    addTearDown(() => debugDefaultTargetPlatformOverride = null);
+    PackageInfo.setMockInitialValues(
+      appName: 'Arabic Grammar',
+      packageName: 'com.ebaidllc.arabicgrammar',
+      version: '0.9.6',
+      buildNumber: '83',
+      buildSignature: '',
+    );
+    var enabled = false;
+    await tester.pumpWidget(
+      MaterialApp(
+        locale: const Locale('en'),
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        home: AboutScreen(
+          contentCatalog: _draftCatalog(),
+          onEnableReviewerAccess: () async {
+            enabled = true;
+            return true;
+          },
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    for (var tap = 0; tap < 7; tap++) {
+      await tester.tap(find.text('0.9.6'));
+      await tester.pump(const Duration(milliseconds: 100));
+    }
+    await tester.pumpAndSettle();
+    expect(enabled, isTrue);
+    expect(
+      find.text('Reviewer access enabled on this device.'),
+      findsOneWidget,
+    );
+    await tester.pumpWidget(const SizedBox());
+    debugDefaultTargetPlatformOverride = null;
   });
 
   testWidgets('shows glossary examples and supports bookmarks', (tester) async {

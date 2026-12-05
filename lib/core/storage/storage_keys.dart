@@ -5,6 +5,7 @@ abstract final class StorageKeys {
   static const textScale = 'accessibility.textScale';
   static const learningMode = 'learning.mode';
   static const learnerProfile = 'learner.profile';
+  static const androidReviewerAccess = 'android.reviewerAccess';
   static const bookmarkPrefix = 'bookmark.';
   static const reviewPrefix = 'review.';
 

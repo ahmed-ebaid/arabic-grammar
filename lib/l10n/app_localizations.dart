@@ -758,6 +758,12 @@ abstract class AppLocalizations {
   /// **'Unable to load the app version.'**
   String get aboutAppVersionError;
 
+  /// No description provided for @androidReviewerAccessEnabled.
+  ///
+  /// In en, this message translates to:
+  /// **'Reviewer access enabled on this device.'**
+  String get androidReviewerAccessEnabled;
+
   /// No description provided for @aboutPurposeTitle.
   ///
   /// In en, this message translates to:

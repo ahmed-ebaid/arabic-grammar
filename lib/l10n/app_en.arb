@@ -184,6 +184,7 @@
     }
   },
   "aboutAppVersionError": "Unable to load the app version.",
+  "androidReviewerAccessEnabled": "Reviewer access enabled on this device.",
   "aboutPurposeTitle": "Our purpose",
   "aboutPurposeBody": "إعراب teaches learners to infer Arabic word endings from grammar, word form, and context. Lessons move gradually from examples to independent reading without vowel marks.",
   "aboutCompanyTitle": "Developed by Ebaid LLC",

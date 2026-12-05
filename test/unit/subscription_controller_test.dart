@@ -1,8 +1,12 @@
+import 'dart:io';
+
 import 'package:arabic_grammar/core/subscriptions/subscription_controller.dart';
 import 'package:arabic_grammar/core/subscriptions/subscription_configuration.dart';
+import 'package:arabic_grammar/core/storage/storage_keys.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:hive_flutter/hive_flutter.dart';
 import 'package:purchases_flutter/errors.dart';
 
 void main() {
@@ -42,6 +46,48 @@ void main() {
     expect(controller.isInternalTestAccess, isFalse);
     expect(controller.hasPlusAccess, isFalse);
   });
+
+  test(
+    'Android reviewer access persists without changing billing entitlement',
+    () async {
+      final directory = await Directory.systemTemp.createTemp(
+        'android-reviewer-access-',
+      );
+      Hive.init(directory.path);
+      final box = await Hive.openBox<dynamic>('settings');
+      addTearDown(() async {
+        await box.close();
+        await directory.delete(recursive: true);
+        debugDefaultTargetPlatformOverride = null;
+      });
+
+      debugDefaultTargetPlatformOverride = TargetPlatform.android;
+      var controller = SubscriptionController.withGateway(
+        const _FakeSubscriptionGateway(),
+        settingsBox: box,
+      );
+      expect(controller.isAndroidReviewerAccess, isFalse);
+      expect(await controller.enableAndroidReviewerAccess(), isTrue);
+      expect(controller.isAndroidReviewerAccess, isTrue);
+      expect(controller.hasPlusAccess, isTrue);
+      expect(controller.isPlusActive, isFalse);
+      expect(box.get(StorageKeys.androidReviewerAccess), isTrue);
+      controller.dispose();
+
+      controller = SubscriptionController.withGateway(
+        const _FakeSubscriptionGateway(),
+        settingsBox: box,
+      );
+      expect(controller.isAndroidReviewerAccess, isTrue);
+      expect(controller.isPlusActive, isFalse);
+      expect(await controller.enableAndroidReviewerAccess(), isFalse);
+      controller.dispose();
+
+      debugDefaultTargetPlatformOverride = TargetPlatform.iOS;
+      expect(controller.isAndroidReviewerAccess, isFalse);
+    },
+  );
+
   test(
     'restore activates Plus only when the entitlement is returned',
     () async {

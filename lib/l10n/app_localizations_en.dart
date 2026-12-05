@@ -377,6 +377,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get aboutAppVersionError => 'Unable to load the app version.';
 
   @override
+  String get androidReviewerAccessEnabled =>
+      'Reviewer access enabled on this device.';
+
+  @override
   String get aboutPurposeTitle => 'Our purpose';
 
   @override

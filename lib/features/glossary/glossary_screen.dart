@@ -211,27 +211,30 @@ class _TermCard extends StatelessWidget {
 
   Widget _lessonLink(BuildContext context, Lesson lesson) {
     final l10n = AppLocalizations.of(context);
-    final unlocked = lesson.prerequisites.every(progressController.isCompleted);
     final level = catalog.levels.firstWhere(
       (level) => level.lessonIds.contains(lesson.id),
     );
     final premiumLocked =
         level.order > 1 && !subscriptionController.hasPlusAccess;
+    final reviewerAccess = subscriptionController.isAndroidReviewerAccess;
+    final prerequisiteLocked =
+        !reviewerAccess &&
+        !lesson.prerequisites.every(progressController.isCompleted);
     return ListTile(
       contentPadding: EdgeInsets.zero,
       leading: Icon(
-        !unlocked || premiumLocked
+        prerequisiteLocked || premiumLocked
             ? Icons.lock_outline
             : Icons.menu_book_outlined,
       ),
       title: ArabicDiacriticsText(lesson.title.forLanguage(languageCode)),
-      subtitle: !unlocked
+      subtitle: prerequisiteLocked
           ? Text(l10n.lessonLockedPrevious)
           : premiumLocked
           ? Text(l10n.plusRequired)
           : null,
-      trailing: unlocked ? const Icon(Icons.chevron_right) : null,
-      onTap: !unlocked
+      trailing: !prerequisiteLocked ? const Icon(Icons.chevron_right) : null,
+      onTap: prerequisiteLocked
           ? null
           : () => Navigator.of(context).push<void>(
               MaterialPageRoute<void>(
